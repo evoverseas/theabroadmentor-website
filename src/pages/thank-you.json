@@ -1,0 +1,10 @@
+{
+ "type": "static",
+ "title": "Thank You",
+ "description": "Thanks for contacting us.",
+ "noindex": true,
+ "date": "2026-12-15",
+ "no_form": true,
+ "slug": "thank-you",
+ "handwritten": true
+}

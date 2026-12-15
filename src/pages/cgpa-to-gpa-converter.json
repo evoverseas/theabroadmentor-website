@@ -1,0 +1,93 @@
+{
+ "slug": "cgpa-to-gpa-converter",
+ "title": "CGPA to GPA Converter: 10-Point to 4.0 Scale",
+ "description": "Convert an Indian 10-point CGPA to a US 4.0 GPA: 8.0 CGPA ≈ 3.2 GPA on the simple ×0.4 method. Two methods, a quick table, and why WES differs.",
+ "h1": "CGPA to GPA Converter: 10-point to 4.0 scale",
+ "eyebrow": "Free tool · US admissions",
+ "sub": "Turn your Indian CGPA into an approximate US 4.0 GPA, and see why universities may work it out differently.",
+ "intro": "<strong>The simplest estimate is GPA ≈ CGPA × 0.4</strong>, so an 8.0 CGPA out of 10 is about 3.2 on the US 4.0 scale. This is an approximation, not an official conversion. US universities, and credential evaluators such as WES, do their own evaluation from your transcript, and their figure can differ.",
+ "news": [],
+ "date": "2026-12-15",
+ "read_min": 3,
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Guides",
+   "/#guides"
+  ],
+  [
+   "CGPA to GPA converter",
+   null
+  ]
+ ],
+ "proof": [
+  [
+   "× 0.4",
+   "simple 10-point to 4.0 estimate"
+  ],
+  [
+   "8.0 → 3.2",
+   "example on the simple method"
+  ],
+  [
+   "WES",
+   "does its own evaluation"
+  ]
+ ],
+ "proof_note": "",
+ "faq": [
+  {
+   "q": "How do I convert CGPA out of 10 to GPA out of 4?",
+   "a": "<p>The simplest estimate is CGPA ÷ 10 × 4, which is the same as CGPA × 0.4. An 8.0 CGPA becomes about 3.2 on a 4.0 scale. It is an approximation, not an official conversion.</p>"
+  },
+  {
+   "q": "Is the ×0.4 method official?",
+   "a": "<p>No. We know of no official CGPA-to-GPA formula that all US universities accept. Each university, or a credential evaluator such as WES that it names, evaluates your transcript in its own way, so the result can differ from the ×0.4 estimate.</p>"
+  },
+  {
+   "q": "Do US universities need a WES evaluation?",
+   "a": "<p>Some do and many do not; others accept a different evaluator. Check the admissions page of each university on your list. If one asks for WES, the GPA on the WES report is the one that counts there.</p>"
+  },
+  {
+   "q": "Should I write my converted GPA on the application?",
+   "a": "<p>If the form lets you pick the scale, enter your CGPA as printed (for example 8.2 out of 10). Convert only if the university asks for a 4.0-scale GPA, and say which method you used.</p>"
+  },
+  {
+   "q": "What GPA do I need for an MS in the USA?",
+   "a": "<p>It depends on the university and course, and admissions look at the whole profile: CGPA, backlogs, projects, test scores and the SOP.</p>"
+  }
+ ],
+ "related": [
+  [
+   "Study in the USA from Hyderabad",
+   "study-in-usa.html"
+  ],
+  [
+   "MS in USA cost for Indian students",
+   "guide-usa.html"
+  ],
+  [
+   "MS in computer science and data science in the USA",
+   "ms-in-computer-science-and-data-science-in-usa.html"
+  ],
+  [
+   "USA Fall 2027 application timeline",
+   "usa-fall-2027-application-timeline.html"
+  ],
+  [
+   "Online GRE coaching",
+   "gre-coaching-hyderabad.html"
+  ],
+  [
+   "IELTS band score calculator",
+   "ielts-band-score-calculator.html"
+  ]
+ ],
+ "scripts": [
+  "gpa-tool.js"
+ ],
+ "type": "tool"
+}

@@ -1,0 +1,15 @@
+{
+ "type": "static",
+ "title": "{{FOUNDER}}, Founder of {{BRAND}}",
+ "description": "{{FOUNDER}} is the founder of {{BRAND}}, a study abroad mentoring service in Hyderabad. What she helps students with, and the guides she has reviewed.",
+ "date": "2026-12-15",
+ "crumbs": [["Home", "/"], ["About", "/about.html"], ["{{FOUNDER}}", null]],
+ "faq": [
+  {"q": "Who founded {{BRAND}}?", "a": "<p>{{FOUNDER}} founded {{BRAND}}, a study abroad mentoring service based in Hyderabad, Telangana.</p>"},
+  {"q": "Where is {{FOUNDER}} based?", "a": "<p>In Hyderabad, Telangana. Mentoring is online across India, and in person in Hyderabad by appointment.</p>"},
+  {"q": "Does {{FOUNDER}} review the guides on this site?", "a": "<p>Yes. She reviews every guide before it is published and whenever it is updated. Each guide shows its last-updated date.</p>"},
+  {"q": "How can I contact {{FOUNDER}}?", "a": "<p>Send the free profile check form on this page, or message <a href=\"{{INSTAGRAM}}\" rel=\"noopener\">@{{IG_HANDLE}}</a> on Instagram.</p>"}
+ ],
+ "slug": "alisha-budhani",
+ "handwritten": true
+}

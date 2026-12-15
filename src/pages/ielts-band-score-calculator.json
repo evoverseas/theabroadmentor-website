@@ -1,0 +1,101 @@
+{
+ "slug": "ielts-band-score-calculator",
+ "title": "IELTS Band Score Calculator: Overall Band & Rounding Rule",
+ "description": "Enter your Listening, Reading, Writing and Speaking bands to get your IELTS overall band. An average of 6.25 rounds up to 6.5; 6.75 rounds up to 7.",
+ "h1": "IELTS band score calculator: your overall band in seconds",
+ "eyebrow": "IELTS tools for Hyderabad students",
+ "sub": "Enter your four section bands. We apply the official IELTS rounding rule and show what universities usually ask for.",
+ "intro": "<strong>Your IELTS overall band is the average of your four section bands, rounded to the nearest half band.</strong> An average ending in .25 rounds up to the next half band, and one ending in .75 rounds up to the next whole band. Example: 6.5, 6.5, 5.0 and 7.0 average 6.25, so the overall band is 6.5. Rounding rule source: ielts.org.",
+ "news": [],
+ "date": "2026-12-09",
+ "read_min": 3,
+ "crumbs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Tests & coaching",
+   "ielts-coaching-in-hyderabad.html"
+  ],
+  [
+   "IELTS band score calculator",
+   null
+  ]
+ ],
+ "proof": [
+  [
+   "4 sections",
+   "Listening, Reading, Writing, Speaking averaged"
+  ],
+  [
+   ".25 → up",
+   "6.25 becomes 6.5"
+  ],
+  [
+   ".75 → up",
+   "6.75 becomes 7.0"
+  ],
+  [
+   "Half band",
+   "overall is reported in half bands"
+  ]
+ ],
+ "proof_note": "",
+ "faq": [
+  {
+   "q": "How is the IELTS overall band score calculated?",
+   "a": "<p>Add your Listening, Reading, Writing and Speaking bands, divide by four and round to the nearest half band. An average ending in .25 rounds up to the next half band and .75 rounds up to the next whole band (ielts.org).</p>"
+  },
+  {
+   "q": "Is 6.25 rounded to 6 or 6.5 in IELTS?",
+   "a": "<p>6.5. IELTS rounds an average ending in .25 up to the next half band.</p>"
+  },
+  {
+   "q": "Is 6.75 rounded to 6.5 or 7 in IELTS?",
+   "a": "<p>7.0. An average ending in .75 rounds up to the next whole band.</p>"
+  },
+  {
+   "q": "What IELTS band do I need for a master's abroad?",
+   "a": "<p>Most master's courses in the UK, Australia and Ireland ask for an overall 6.5, often with no section below 5.5–6.0. Canadian master's often ask 6.5–7.0 and US master's 6.5–7.5. Always check the course page.</p>"
+  },
+  {
+   "q": "Can I improve just one IELTS section?",
+   "a": "<p>Yes. IELTS One Skill Retake lets you retake one section after a full test. In India it costs ₹12,650 (IDP lists ₹13,900 from 1 January 2027). Not every university accepts it, so check first.</p>"
+  },
+  {
+   "q": "How can I raise my IELTS band?",
+   "a": "<p>Find your weakest section with a full timed mock, then practise it with feedback.</p>"
+  }
+ ],
+ "related": [
+  [
+   "IELTS score requirements by country",
+   "ielts-score-requirements-by-country.html"
+  ],
+  [
+   "IELTS exam fee in India",
+   "ielts-exam-fee-in-india.html"
+  ],
+  [
+   "IELTS exam dates in Hyderabad",
+   "ielts-exam-dates-hyderabad.html"
+  ],
+  [
+   "IELTS vs PTE vs TOEFL vs Duolingo",
+   "guide-ielts.html"
+  ],
+  [
+   "Online IELTS coaching",
+   "ielts-coaching-in-hyderabad.html"
+  ],
+  [
+   "CGPA to GPA converter",
+   "cgpa-to-gpa-converter.html"
+  ]
+ ],
+ "scripts": [
+  "band-calc.js"
+ ],
+ "type": "tool"
+}

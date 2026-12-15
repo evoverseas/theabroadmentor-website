@@ -1,0 +1,6 @@
+<nav class="bar" aria-label="Quick actions">
+{{#WHATSAPP}}<a class="btn btn--wa" href="{{WHATSAPP_URL}}?text=[[wa_text]]" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>{{/WHATSAPP}}
+{{#PHONE}}<a class="btn btn--ghost" href="tel:{{PHONE_TEL}}"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>{{/PHONE}}
+{{^WHATSAPP}}{{^PHONE}}<a class="btn btn--ghost" href="{{IG_DM}}" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Message</a>{{/PHONE}}{{/WHATSAPP}}
+<a class="btn btn--main" href="[[cta_href]]">Free profile check</a>
+</nav>

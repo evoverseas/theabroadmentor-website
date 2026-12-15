@@ -1,0 +1,22 @@
+{
+ "type": "static",
+ "title": "Study Abroad Consultants in Hyderabad",
+ "description": "Study abroad consultants in Hyderabad and Telangana: online counselling, in person by appointment, plus Hyderabad test centres, visa biometrics and the US consulate.",
+ "faq": [
+  {
+   "q": "Do you have an office in Hyderabad?",
+   "a": "<p>{{BRAND}} works online and meets students in Hyderabad by appointment. There is no walk-in office, so message us first and we will agree a time and place.</p>"
+  },
+  {
+   "q": "Can students from other Telangana districts use this service?",
+   "a": "<p>Yes. Counselling is online by phone, WhatsApp or video call, so students from any district in Telangana, or anywhere in India, can get advice.</p>"
+  },
+  {
+   "q": "Where do Hyderabad students give visa biometrics?",
+   "a": "<p>For many countries at VFS Global in Punjagutta Metro Station, by appointment. US applicants use the US Consulate General in Nanakramguda for the interview. See the VFS Hyderabad and US Consulate guides for current details.</p>"
+  }
+ ],
+ "date": "2026-12-15",
+ "slug": "study-abroad-consultants-hyderabad",
+ "handwritten": true
+}
