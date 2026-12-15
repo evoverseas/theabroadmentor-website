@@ -1,8 +1,0 @@
-{
- "type": "static",
- "title": "Contact {{BRAND}}",
- "description": "Contact {{BRAND}} for study abroad advice from Hyderabad{{#WHATSAPP}} on WhatsApp{{/WHATSAPP}}{{#PHONE}}, by phone{{/PHONE}}, on Instagram or with the free profile check form. Online, or in person by appointment.",
- "date": "2026-12-15",
- "slug": "contact",
- "handwritten": true
-}

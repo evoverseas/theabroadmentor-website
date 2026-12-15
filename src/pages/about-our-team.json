@@ -1,8 +1,0 @@
-{
- "slug": "about-our-team",
- "type": "redirect",
- "redirect": "about.html",
- "target_label": "About {{BRAND}}",
- "title": "About {{BRAND}}",
- "handwritten": true
-}
