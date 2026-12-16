@@ -78,7 +78,7 @@ Bachelor's (BS / BA) | $20,000–$40,000 | ₹19–38 lakh | $950–$1,500
 - USA Fall 2027 application timeline
 - CGPA to GPA converter
 - Post-study work visas compared
-- Universities that accept the Duolingo English Test
+- Universities that accept the Duolingo English Test Also useful: F-1 visa fee in India · GRE exam fee in India · how many Indian students study in the USA
 
 ## Official sources Rules and fees change. Confirm current figures on the official sites before you apply or pay.
 
@@ -857,7 +857,7 @@ University of Chester | Up to £3,000 | Around 60%+
 - Apply early; many merit scholarships and early-deposit discounts are first-come.
 - Use a January intake to apply for more scholarships if you miss September.
 - Work part-time, up to 20 hours a week in term time, for living expenses.
-- Compare collateral-free and secured loans for the best rate. Loan guide .
+- Compare collateral-free and secured loans for the best rate. Loan guide . Also useful: MSc Data Science in the UK · MBA in the UK · Masters in Finance in the UK · studying in the UK after a gap
 
 ## Official sources The £558 visa fee, the £776 a year health surcharge and the living-cost amounts were checked on GOV.UK on 15 Dec 2026. Tuition and scholarship figures are indicative: confirm them on each university's page.
 
@@ -919,7 +919,7 @@ Admission | Competitive, strict deadlines | More flexible, faster decisions
 ## Can I earn while studying, and what happens after?
 - While studying: up to 140 full days or 280 half days a year.
 - After graduating: you can stay for up to 18 months to look for work, then move to an EU Blue Card.
-- Funding: see the DAAD scholarship guide and education loans if you need help with the blocked account.
+- Funding: see the DAAD scholarship guide and education loans if you need help with the blocked account. Also useful: MBA in Germany fees in rupees
 
 ## Official sources Checked 15 Dec 2026: the German Missions in India give the blocked account for the first year as €11,904, with no more than €992 a month withdrawable. TU Munich charges non-EU master's students usually €4,000 or €6,000 a semester, rising to €4,600 or €6,800 from winter semester 2027/28 for new students. The semester contribution varies by university and city; check your university's fee page.
 
@@ -985,6 +985,7 @@ Total to arrange before the visa | | ≈ ₹25–51 lakh plus travel
 - Part-time work: students can usually work up to 24 hours a week off campus during academic sessions and full-time during scheduled breaks.
 
 ## How long can I work in Canada after my master's? Graduates of master's programmes can usually get a Post-Graduation Work Permit (PGWP) of up to 3 years, even if the programme is shorter than 2 years. College programmes give a PGWP equal to their length, up to 3 years, if the field of study is eligible. You also need a language test result when you apply for the PGWP.
+ Also useful: MBA in Canada for Indian students
 
 ## Official sources Checked 15 Dec 2026 on IRCC: a single student outside Quebec must show CAD 23,448 for living costs for applications received on or after 1 September 2026; the study permit fee is CAD 150 and biometrics CAD 85; and master's graduates of programmes of at least 8 months can apply for a 3-year PGWP if they meet the other conditions. See Canada study permit fees in rupees .
 
@@ -1100,7 +1101,7 @@ University of Melbourne: Master of Information Technology | AUD 143,808 indicati
 ## What work rights help me offset the cost?
 - While studying: up to 48 hours a fortnight during study periods.
 - After graduating: under the Australia–India trade agreement, Indian graduates can usually get 2 years of post-study work after a bachelor's, 3 after a master's and 4 after a PhD on the subclass 485 visa.
-- Regional study: studying in regional areas can add extra post-study work time.
+- Regional study: studying in regional areas can add extra post-study work time. Also useful: MBA in Australia fees in rupees · Australian biometrics in Hyderabad
 
 ## Official sources Checked 15 Dec 2026 on Home Affairs: the Student visa (subclass 500) costs from AUD 2,500, students must show AUD 29,710 for 12 months of living costs, and you can work up to 48 hours a fortnight while your course is in session. From 28 November 2026, an extra Onshore Application Charge applies to some Student visa applications made inside Australia. Tuition figures come from each university's own fee page.
 
@@ -1281,6 +1282,7 @@ Your course | Visa fee | Health surcharge | Total
  Read next: Study in the UK with a study gap · UK master’s with a placement year
 
 ## What happens after my course? The Graduate visa lets you stay and work after a UK degree. If you apply on or before 31 December 2026 it lasts 2 years (3 years after a PhD). From 1 January 2027 it drops to 18 months for bachelor's and master's graduates. See our post-study work comparison .
+ Also useful: UK scholarships for Indian students · the UK January intake
 
 ## Official sources Figures on this page were checked on 23 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1397,7 +1399,7 @@ Visa length | Who gets it | Application fee | Healthcare surcharge | Total
 - Starting a 1-year master's in September 2026 or January 2027? You'll finish in 2027 or later, so you'll get 18 months, not 2 years. Plan your job search for that window.
 - Use the 18 months well: start applying for jobs that sponsor the Skilled Worker visa during your final term.
 - Compare countries: our post-study work comparison shows Canada, Australia, Ireland and Germany side by side.
-- Read the UK student visa guide for the first step.
+- Read the UK student visa guide for the first step. Also useful: UK scholarships for Indian students · UK master's with placement year
 
 ## Official sources Figures on this page were checked on 23 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1473,7 +1475,7 @@ First-year tuition | your offer letter | paid or shown on top
 - During studies: students can usually work up to 24 hours a week off campus during academic sessions, and full-time during scheduled breaks.
 - After a master's: the Post-Graduation Work Permit (PGWP) can last up to 3 years, even for programmes shorter than 2 years.
 - After a college programme: the PGWP usually matches the programme length, up to 3 years, if the field of study is eligible.
-- Language test for the PGWP: you must show English or French results when you apply. See our post-study work comparison .
+- Language test for the PGWP: you must show English or French results when you apply. See our post-study work comparison . Also useful: MBA in Canada fees
 
 ## Official sources IRCC fees and fund amounts on this page were re-checked on 15 Dec 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1545,6 +1547,7 @@ Before you book | Admission letter, APS certificate, funded blocked account and 
 - Health insurance valid from your arrival date, and fee proof for private universities or language courses. Need to skip IELTS? See Germany without IELTS . Compare countries in our visa documents checklist .
 
 ## What happens after I graduate? Graduates of German universities can get a residence permit of up to 18 months to look for a job related to their degree. Read our post-study work comparison and, for funding, the DAAD scholarship guide .
+ Also useful: Studienkolleg after 12th · MBA in Germany fees
 
 ## Official sources Figures on this page were checked on 23 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1663,7 +1666,7 @@ Timing | You must have held a Student visa in the last 6 months
 - Your degree must be from a CRICOS-registered course.
 - You need health insurance, an Australian Federal Police check application and proof of the required English level when you apply.
 - Family members can be included on the 485.
-- Compare it with other countries in our post-study work comparison .
+- Compare it with other countries in our post-study work comparison . Also useful: MBA in Australia fees · cheapest universities in Australia
 
 ## Official sources Figures on this page were checked on 23 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1719,7 +1722,7 @@ January 2028 (UK, Canada) | A sensible plan B if September 2027 is too tight | W
 - Waiting for a perfect profile instead of applying early; some courses close before the published deadline when full.
 - Booking an English test before checking which test each university accepts.
 - Ignoring visa lead times: the UK, Canada and Australia all need proof of funds. Canada asks a single student for CAD 23,448 in living-cost funds for applications from 1 September 2026. See MS in Canada cost .
-- Applying to one country only. Compare in our post-study work comparison .
+- Applying to one country only. Compare in our post-study work comparison . Also useful: costs and visa rules fact sheet · UK January 2028 intake plan
 
 ## Official sources Dates on this page were checked on 15 Dec 2026. Deadlines change every year, so always confirm the current date on the official page before you apply.
 
@@ -1825,6 +1828,7 @@ When you ask | Transfer (new date) | Cancellation
 - Use a One Skill Retake if you missed your target in just one section; at ₹12,650 it costs less than a full retest.
 - Leave a buffer before deadlines. Results take time, and a retake needs a new booking.
 - Check whether you need IELTS at all. Many universities accept an English medium of instruction letter, PTE or Duolingo. Check where your mocks put you with the IELTS band score calculator .
+ Also useful: TOEFL exam fee in India (₹15,729) · Duolingo vs PTE: which is easier
 
 ## Official sources IELTS fee, transfer and cancellation figures on this page were checked on IDP IELTS India's pages on 9 Dec 2026; figures for other tests carry their own checked dates. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1892,6 +1896,7 @@ Retake the whole test | 2 × ₹18,900 | ₹37,800
 
 ## PTE exam fee in India in 2027 The ₹18,900 on this page is the PTE Academic fee from Pearson's India price list, last checked on 23 October 2026. We could not re-check Pearson's page on 9 December 2026, so confirm the amount on Pearson's test centres and fees page before you book a 2027 date. For comparison, IELTS in India is ₹19,000 now, with IDP proposing ₹20,900 from 1 January 2027: see the IELTS exam fee in India .
  Budgeting for a loan too? Try the education loan EMI calculator , and see IELTS exam dates in Hyderabad if you are weighing the two tests, or Duolingo vs PTE .
+ Also useful: TOEFL exam fee in India
 
 ## Official sources Figures on this page were checked on 23 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1941,6 +1946,7 @@ Ireland | Set by the university | 6.0–6.5
 - Check your universities first: some accept PTE or Duolingo, which can be cheaper or faster; compare in IELTS vs PTE vs TOEFL vs Duolingo .
 - Academic, not General Training, for university admission. For Canada's PGWP later, General Training is one of the accepted tests.
 - Book after preparing: the test costs about ₹19,000 in India; see the IELTS exam fee guide . Booking your test? See IELTS exam fee in India , IELTS exam dates in Hyderabad and the IELTS band score calculator .
+ Also useful: study abroad costs and visa rules fact sheet · online IELTS coaching · TOEFL exam fee in India
 
 ## Official sources Figures on this page were checked on 10 Nov 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -1980,16 +1986,16 @@ Germany | Job-search residence permit | Up to 18 months, not renewable | Any job
 Netherlands | Orientation year | 1 year | Work freely; €254 IND fee in 2026
 France | Job-search stay for master’s graduates | Varies by permit type and nationality | Confirm the current rule with Campus France India
 
-## UK: Graduate visa The Graduate visa lasts 2 years if you apply on or before 31 December 2026 and 18 months if you apply on or after 1 January 2027 . PhD graduates get 3 years. The application fee is £937 and the healthcare surcharge is usually £1,035 for each year.
+## How long can I work in the UK after my degree? The Graduate visa lasts 2 years if you apply on or before 31 December 2026 and 18 months if you apply on or after 1 January 2027 . PhD graduates get 3 years. The application fee is £937 and the healthcare surcharge is usually £1,035 for each year.
  You must apply from inside the UK, and you cannot extend the visa, though you may be able to switch to another visa such as Skilled Worker. Read our Study in the UK guide .
 
-## Canada: Post-Graduation Work Permit (PGWP) Master’s graduates can get a 3-year PGWP even if the programme was under 2 years, as long as it was at least 8 months and they meet all other conditions. Since 1 November 2024 most applicants must show language results: CLB 7 for a university degree and CLB 5 for a college programme. Master’s programmes have no field-of-study requirement. Read MS in Canada cost and study in Canada without IELTS .
+## How long is the Canada PGWP after a master's? Master’s graduates can get a 3-year PGWP even if the programme was under 2 years, as long as it was at least 8 months and they meet all other conditions. Since 1 November 2024 most applicants must show language results: CLB 7 for a university degree and CLB 5 for a college programme. Master’s programmes have no field-of-study requirement. Read MS in Canada cost and study in Canada without IELTS .
 
-## USA: OPT and STEM OPT F-1 students can get up to 12 months of post-completion OPT at each education level. Students with a qualifying STEM degree can add a 24-month extension, which requires an employer enrolled in E-Verify and a signed training plan (Form I-983). A student can use the extension only once per qualifying degree. Read our USA cost guide and Study in the USA guide .
+## How long is OPT and STEM OPT in the USA? F-1 students can get up to 12 months of post-completion OPT at each education level. Students with a qualifying STEM degree can add a 24-month extension, which requires an employer enrolled in E-Verify and a signed training plan (Form I-983). A student can use the extension only once per qualifying degree. Read our USA cost guide and Study in the USA guide .
 
-## Australia: Temporary Graduate visa (485) The Post-Higher Education Work stream is usually between 2 and 3 years depending on your qualification, and you must be 35 or under when you apply, with some exceptions. Graduates of regional campuses may get an additional 1 to 2 years through the second stream. Read our Study in Australia guide .
+## How long is Australia's 485 visa? The Post-Higher Education Work stream is usually between 2 and 3 years depending on your qualification, and you must be 35 or under when you apply, with some exceptions. Graduates of regional campuses may get an additional 1 to 2 years through the second stream. Read our Study in Australia guide .
 
-## Ireland, Germany, the Netherlands and France
+## What do Ireland, Germany, the Netherlands and France allow?
 - Ireland: Level 9+ graduates can get Stamp 1G for up to 24 months in two 12-month blocks. See MS in Ireland cost .
 - Germany: graduates can get a residence permit of up to 18 months to look for qualified work, then switch to a skilled-worker permit or EU Blue Card. See Study in Germany .
 - Netherlands: graduates of Dutch programmes get a 1-year orientation year. See MS in the Netherlands cost .
@@ -1999,7 +2005,7 @@ France | Job-search stay for master’s graduates | Varies by permit type and na
 - Longest single permit: Canada (up to 3 years) and the USA (up to 36 months for STEM) lead on paper. Check the language and employer conditions.
 - Shortest time to apply: the UK needs you to apply from inside the country before your student visa expires, so plan the timing.
 - Budget first: a long work permit is useless if the total cost is out of reach. Compare tuition and living costs in the loan guide and the cost pages above.
-- Rules change: the UK change on 1 January 2027 is a good example, so always check the official page the week you apply.
+- Rules change: the UK change on 1 January 2027 is a good example, so always check the official page the week you apply. Also useful: University of Limerick fees · University College Cork fees · all costs and visa rules on one page · Indian students abroad by country · the Netherlands' zoekjaar route · studying in France
 
 ## Official sources Figures on this page were checked on 22 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2115,7 +2121,7 @@ Up to 30 days before your start date | Fly to the US. You can't enter earlier th
 - Waiting for a perfect test score and missing the early deadlines.
 - Applying only to very competitive programmes with no safe options.
 - Arranging the loan after the offer arrives instead of during applications. See our education loan guide .
-- Leaving visa preparation until the week of the interview.
+- Leaving visa preparation until the week of the interview. Also useful: what the GRE costs in India · F-1 visa and SEVIS fees · your interview day at the US Consulate Hyderabad
 
 ## Official sources Figures on this page were checked on 26 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2180,7 +2186,7 @@ Australia | AUD 29,710 financial capacity | AUD 2,500 visa charge from 1 July 20
 - List your real budget: tuition, living and a buffer, not just tuition.
 - Shortlist two or three countries from the table, then compare programmes, not countries.
 - Read the detailed cost guides: Germany , France , Ireland , Netherlands , UK , Canada .
-- Check education loans and scholarships in the loan guide and scholarship guide .
+- Check education loans and scholarships in the loan guide and scholarship guide . Also useful: University of Limerick fees in rupees · where Indian students study abroad, by country · the study abroad costs and visa rules fact sheet · study in France: public fees from €3,950 · study in the Netherlands
 
 ## Official sources Figures on this page were checked on 22 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2270,7 +2276,7 @@ Every country asks for a passport, an admission letter and proof of funds , plus
 - Letting the 28-day UK balance window slip or submitting a statement older than allowed.
 - Paying visa fees to anyone but the official portal.
 - Submitting documents that do not match each other, such as different names or dates on the passport, CAS and bank statements.
-- Waiting until the last month: the TB test, APS certificate and bank letters all take time. Check the intake planner .
+- Waiting until the last month: the TB test, APS certificate and bank letters all take time. Check the intake planner . Also useful: US F-1 visa and SEVIS fees · how we prepare and check visa files · France student visa basics · Netherlands residence permit basics
 
 ## Official sources Figures on this page were checked on 22 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2333,6 +2339,7 @@ The U.S. Consulate General in Hyderabad is at Survey No. 115/1, Financial Distri
 ## Do I need to make my social media public? Yes. The U.S. Embassy asks F, M and J visa applicants, among others, to set the privacy settings on all their social media accounts to public so their identity can be vetted. Do this before you apply, and make sure what you've posted matches your DS-160.
 
 ## How do I prepare for the F-1 interview? Most F-1 interviews last only two or three minutes. The officer usually asks about your study plans, your choice of university, how you will pay and your plans after graduating . Clear, honest answers that match your DS-160 and I-20 matter far more than memorised scripts. Practise with our list of F-1 visa interview questions , and see the Fall 2027 timeline if you're still applying.
+ Also useful: F-1 visa fee and SEVIS fee in rupees · student visa help in Hyderabad
 
 ## Official sources Figures on this page were checked on 29 Oct 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2414,6 +2421,7 @@ Ireland | After you submit the online AVATS application | Bring the signed summa
 - One cabin-size bag per person at most. Larger bags aren't allowed, and the centre can't store prohibited items.
 - No sharp objects, aerosols, lighters or vapes. Bags may be x-rayed and searched. These rules come from the VFS Canada Hyderabad page; other centres follow similar security rules. Check your own centre's page before you go.
  Most delays at the centre come from missing or mismatched documents.
+ Also useful: student visa help in Hyderabad · UAE student visa steps
 
 ## Official sources Centre details were checked on 29 Oct 2026 and booking rules on 9 Nov 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2527,6 +2535,7 @@ Germany, France, Singapore, Japan, South Korea
 - Plan the loan and the scholarship together. The grant usually arrives after you start, so most students still need an education loan or savings for the first fees and the visa funds. Estimate the repayment with the education loan EMI calculator .
 - Check the income certificate date. An outdated certificate is a common reason for delays.
 - Pick an eligible country. A strong offer in Ireland or the Netherlands won't qualify for this scheme. See also our scholarships guide .
+ Also useful: Indian students abroad: 2026 statistics
 
 ## Official sources Figures on this page were checked on 3 Dec 2026. Rules and fees change, so always confirm the current numbers on the official site before you pay or apply.
 
@@ -2723,3 +2732,188 @@ Q: Is the UK Graduate visa still 2 years?
 A: Only if you apply on or before 31 December 2026. Applications from 1 January 2027 get 18 months (3 years for a PhD).
 Q: Where do I give visa biometrics in Hyderabad?
 A: UK, Australia, Germany and Ireland: VFS Global at Punjagutta Metro Station. Canada: the Visa Application Centre at Zonah Crescent, Banjara Hills Road No. 12. US F-1: a US Visa Application Center, then the interview at the US Consulate in Nanakramguda.
+
+======================================================================
+US F-1 visa fee in India: $185 + $350 SEVIS, and the visa integrity fee
+URL: https://theabroadmentor.in/us-f1-visa-fee-in-india.html
+Last updated: 2026-12-15 | Reviewed by Alisha Budhani, Founder
+
+An Indian student pays two US government fees for an F-1 visa: the $185 visa application (MRV) fee and the $350 SEVIS I-901 fee, $535 in all (about ₹49,200). A 2025 US law also sets a visa integrity fee of $250, adjusted for inflation each year, charged when a visa is issued. The SEVIS fee is not refunded if your visa is refused, but you need not pay it again if you reapply within 12 months.
+## What is the F-1 visa fee in India? The F-1 student visa application fee (often called the MRV fee) is $185, and the SEVIS I-901 fee for F-1 students is $350. Together that is $535, about ₹49,200 at ₹92 per US dollar. The $185 fee comes from the State Department's fee schedule, which raised it from $160 for all student visas from 30 May 2023; the $350 SEVIS fee is set by the Department of Homeland Security (ICE).
+
+Fee | Amount (US$) | About (₹) | Paid to, and when
+Visa application (MRV) fee | $185 | ₹17,000 | US State Department, before you book your interview
+SEVIS I-901 fee | $350 | ₹32,200 | DHS on FMJfee.com, after your I-20 and before your interview
+Total of the two | $535 | ₹49,200 |
+Visa integrity fee | $250 in FY2025, adjusted for inflation since | from ₹23,000 | Charged when the visa is issued, under 8 U.S.C. 1806; check whether it is being collected when you apply
+ Sources: Federal Register final rule 2023-06290 (visa fee), ICE I-901 SEVIS fee FAQ, and 8 U.S.C. 1806 (visa integrity fee), all checked 15 December 2026. Rupee figures at ₹92 per US$ (ECB reference rates, 15 December 2026), rounded. Confirm the amount on the official US visa payment site on the day you pay.
+
+## What is the SEVIS fee, and when do I pay it? The SEVIS I-901 fee is a $350 charge every new F-1 student pays to the US Department of Homeland Security before the visa interview. It funds the system that tracks your student record, and you need the SEVIS ID and school code from your Form I-20 to pay it.
+
+- When: after your university sends the I-20, and before your interview. ICE advises allowing at least three business days for the payment to be verified.
+- Where: only on the official site, FMJfee.com. Someone else, such as a parent, may pay it for you.
+- Proof: print the receipt and carry it to your interview with your I-20.
+
+## What happens to the fees if my visa is refused?
+- SEVIS fee: not refunded after a visa refusal, according to ICE's I-901 FAQ.
+- Reapplying within 12 months: you generally do not pay the SEVIS fee again, if your first application was also for a student visa.
+- Visa application fee: a new application means a new fee. Check the official payment site for how long a fee receipt stays valid.
+- Visa integrity fee: under the law it is charged when a visa is issued , so it does not arise on a refusal. Read next: F-1 visa interview questions and sample answers
+
+## What is the US visa integrity fee? The visa integrity fee is a charge created by a 2025 US law (8 U.S.C. 1806) on anyone issued a nonimmigrant visa, including F-1 students, collected at the time the visa is issued. The law set it at $250 for fiscal year 2025 and adjusts it for inflation every year after that. It is charged on top of the other visa fees and cannot be waived or reduced.
+
+- Can it be refunded? The Department of Homeland Security may reimburse it after your visa's validity ends, if you complied with the visa's conditions, for example by leaving within 5 days after your authorised stay ended, or by being granted an extension of status.
+- Is it being collected now? We could not confirm the collection date and current amount from an official State Department page on 15 December 2026. Check the official US visa payment site when you apply, and budget for it.
+
+## How much should I budget for the F-1 visa from Hyderabad?
+Scenario | Fees | About (₹)
+Visa issued, no integrity fee collected | $185 + $350 = $535 | ₹49,200
+Visa issued, integrity fee collected | $535 + at least $250 | from ₹72,200
+Refused, reapply within 12 months | $185 × 2 + $350 once | ₹66,200
+ These are government fees only. Your interview is at the US Consulate in Hyderabad (Nanakramguda) ; travel, documents and courier costs are extra. For the full cost of a US master's, including tuition and living costs, see MS in the USA cost for Indian students .
+
+## In what order do I pay the F-1 fees?
+- Get your Form I-20 The university issues it after you accept the offer and show your funds.
+- Pay the $350 SEVIS fee On FMJfee.com, using the SEVIS ID and school code on your I-20.
+- Fill in the DS-160 and pay the $185 visa fee Keep the DS-160 confirmation page and the fee receipt.
+- Book and attend your interview Carry the I-20, SEVIS receipt and DS-160 confirmation. Our student visa documents checklist lists the rest. Admission rules for F-1 students also changed in 2026: from 15 September 2026, new students are admitted for a fixed period instead of "duration of status". See US F-1 rule changes in 2026 .
+
+## Official sources Figures on this page were checked on 15 Dec 2026. Fees change, so always confirm the current amount on the official site before you pay.
+
+- Federal Register: Schedule of Fees for Consular Services, nonimmigrant visa fees (final rule, effective 30 May 2023)
+- ICE: I-901 SEVIS fee frequently asked questions
+- FMJfee.com: official SEVIS I-901 payment site
+- US Code: 8 U.S.C. 1806, visa integrity fee
+- European Central Bank: euro reference exchange rates
+
+FAQ
+Q: What is the F-1 visa fee for Indian students?
+A: The visa application (MRV) fee for an F-1 student visa is $185, set by the State Department's fee schedule from 30 May 2023. You also pay the $350 SEVIS I-901 fee to the Department of Homeland Security, so the two fees total $535, about ₹49,200 at ₹92 per US dollar.
+Q: Is the SEVIS fee refundable if my F-1 visa is refused?
+A: No. ICE's I-901 FAQ lists a visa refusal as a case with no refund. If you reapply for a student visa within 12 months of your first SEVIS payment, you generally do not have to pay the SEVIS fee again.
+Q: Do Indian students have to pay the $250 visa integrity fee?
+A: The law (8 U.S.C. 1806) charges it to anyone issued a nonimmigrant visa, at the time of issuance, and says it cannot be waived or reduced. It was $250 for fiscal year 2025 and is adjusted for inflation each year. Check the official US visa payment site when you apply to see whether it is being collected and the current amount.
+Q: Can I get the visa integrity fee back?
+A: Possibly. The law lets the Department of Homeland Security reimburse it after the visa's validity ends if you complied with its conditions, for example by leaving the US within 5 days after your authorised stay ended or by being granted an extension of status.
+Q: When do I pay the SEVIS fee?
+A: After you receive your Form I-20 and before your visa interview. ICE advises allowing at least three business days for the payment to be verified before the interview. Pay only on FMJfee.com and take the receipt to your interview.
+
+======================================================================
+TOEFL exam fee in India: ₹15,729, plus every extra charge
+URL: https://theabroadmentor.in/toefl-exam-fee-in-india.html
+Last updated: 2026-12-15 | Reviewed by Alisha Budhani, Founder
+
+The TOEFL iBT fee in India is ₹15,729 , according to ETS's India price list (checked 15 December 2026). ETS says its fees include taxes for India. Late registration adds ₹3,305.08, rescheduling costs ₹5,000 and each additional score report ₹2,000. Cancel at least 4 days before your test and you get back 50% of the test fee.
+## What is the TOEFL exam fee in India? The TOEFL iBT costs ₹15,729 in India. That is the registration fee on ETS's India price list, checked on 15 December 2026. ETS says its test and test-related fees include sales, use, value-added and similar taxes, except in a short list of countries where tax is added at checkout; India is not on that list.
+
+Item | Fee in India
+TOEFL iBT registration | ₹15,729
+Late registration | ₹3,305.08
+Test rescheduling | ₹5,000
+Additional score report, each | ₹2,000
+Speaking or Writing section score review | ₹6,694.92
+Reinstatement of cancelled scores | ₹1,652.54
+Payment return | ₹2,900
+ Source: ETS TOEFL iBT test fees, India site, checked 15 December 2026. The odd paise amounts are as ETS lists them.
+
+## Can I cancel or reschedule TOEFL, and what do I get back?
+- Cancel at least 4 days before your test date: you get back 50% of the test fee, about ₹7,865. For a Saturday test, the deadline is the Tuesday before.
+- Cancel later than that: no refund.
+- Refunds cover the test fee only, not other services, and go back to the account or card you paid from.
+- Reschedule instead: ₹5,000, done at least four full days before your test date. That costs less than losing half the fee. Source: ETS India payment, refund and cancellation terms, and ETS's TOEFL guidance on rescheduling, checked 15 December 2026.
+
+## Is TOEFL cheaper than IELTS and PTE in India? Yes, on the test fee alone: TOEFL iBT is ₹15,729, PTE Academic ₹18,900 and IELTS ₹19,000 (IELTS until 31 December 2026; IDP has proposed ₹20,900 from 1 January 2027). The cheapest test only saves money if every university on your list accepts it, so check acceptance first.
+
+Test | Fee in India | Our guide
+TOEFL iBT | ₹15,729 | This page
+PTE Academic | ₹18,900 | PTE exam fee in India
+IELTS Academic | ₹19,000 (₹20,900 proposed from 2027) | IELTS exam fee in India
+ TOEFL: ETS India, checked 15 December 2026. PTE and IELTS: see each guide for its source and check date.
+
+## What does TOEFL really cost, start to finish?
+Scenario | What you pay | Total
+Register on time, one attempt | ₹15,729 | ₹15,729
+Late registration | ₹15,729 + ₹3,305.08 | ₹19,034.08
+Reschedule once | ₹15,729 + ₹5,000 | ₹20,729
+Take the test twice | 2 × ₹15,729 | ₹31,458
+ Booking late costs almost as much as IELTS, so register as soon as you know your test window.
+ Read next: IELTS vs PTE vs TOEFL vs Duolingo: which to take
+
+## Who should take TOEFL rather than IELTS?
+- Applying mainly to the USA: TOEFL is accepted by many US universities; confirm on each programme's page.
+- Also taking the GRE: both are ETS tests with the same account; the GRE fee in India is $249 .
+- UK, Canada or Australia visas: check the visa rules first. Each country lists the tests it accepts; our score requirements by country guide links to them.
+
+## Official sources Figures on this page were checked on 15 Dec 2026. Fees change, so always confirm the current amount on the official site before you pay.
+
+- ETS: TOEFL iBT test fees (India site)
+- ETS India: payment, refund and cancellation terms
+- ETS: how to reschedule your TOEFL test
+
+FAQ
+Q: What is the TOEFL exam fee in India in 2026?
+A: ₹15,729 for the TOEFL iBT, according to ETS's India price list checked on 15 December 2026. ETS says test fees include taxes, except in a list of countries that does not include India.
+Q: Is TOEFL cheaper than IELTS in India?
+A: Yes, on the test fee. TOEFL iBT costs ₹15,729, against ₹19,000 for IELTS (until 31 December 2026; IDP has proposed ₹20,900 from 2027) and ₹18,900 for PTE Academic. Check that each of your universities accepts TOEFL before you choose it on price.
+Q: How much is the TOEFL rescheduling fee in India?
+A: ₹5,000. ETS's blog says rescheduling should be done at least four full days before your test date.
+Q: Do I get a refund if I cancel my TOEFL test?
+A: Half. Under the ETS India terms, cancelling at least 4 days before your test date refunds 50% of the test fee, about ₹7,865. For a Saturday test, cancel by Tuesday. Later cancellations get no refund.
+Q: How much does it cost to send TOEFL scores to more universities?
+A: Each additional score report costs ₹2,000 in India, according to the ETS India price list.
+
+======================================================================
+GRE exam fee in India: $249, plus rescheduling and refund rules
+URL: https://theabroadmentor.in/gre-exam-fee-in-india.html
+Last updated: 2026-12-15 | Reviewed by Alisha Budhani, Founder
+
+The GRE General Test fee in India is $249 (about ₹22,900) , the same as everywhere outside China, according to ETS (fees effective 1 August 2026). The fee includes sending scores to up to 4 programmes. Rescheduling or changing your test centre costs $55, each extra score report $40, and cancelling at least 4 days before your test refunds 50% of the test fee.
+## What is the GRE exam fee in India? The GRE General Test costs $249 in India , about ₹22,900 at ₹92 per US dollar. ETS lists one fee for "all other areas of the world" outside China, and its fees took effect on 1 August 2026. The fee includes score reports to up to 4 programmes, so most students pay nothing more to send scores to their first four universities.
+
+Item | Fee (US$) | About (₹)
+GRE General Test (includes 4 score reports) | $249 | ₹22,900
+Rescheduling fee | $55 | ₹5,100
+Changing your test centre | $55 | ₹5,100
+Additional Score Report, per recipient | $40 | ₹3,700
+Score Review, Analytical Writing | $60 | ₹5,500
+Score Reinstatement | $50 | ₹4,600
+ Source: ETS GRE General Test fees (India site), fees effective 1 August 2026, checked 15 December 2026. Rupee figures at ₹92 per US$ (ECB reference rates, 15 December 2026), rounded.
+ ETS says its fees already include sales, use and value-added taxes, except in a short list of countries where tax is added at checkout. India is not on that list. ETS India adds that online registrants may be offered the option to pay in rupees.
+
+## Can I cancel or reschedule the GRE, and what do I get back?
+- Cancel at least 4 days before your test date: you get back 50% of the test fee, about $124.50 (≈ ₹11,450). For a Saturday test, the deadline is the Tuesday before.
+- Cancel later than that: no refund.
+- Refunds cover the test fee only, not prep material or other services, and go back to the card or account you paid from.
+- Reschedule instead: $55 (≈ ₹5,100). That is cheaper than losing half the fee, if you can still sit the test within your application window. Source: ETS India payment, refund and cancellation terms, checked 15 December 2026.
+
+## What does the GRE really cost, start to finish?
+Scenario | What you pay | Total
+One attempt, up to 4 universities | Test fee $249 | $249 (≈ ₹22,900)
+One attempt, 8 universities | $249 + 4 × $40 | $409 (≈ ₹37,600)
+Reschedule once | $249 + $55 | $304 (≈ ₹28,000)
+Take the test twice | 2 × $249 | $498 (≈ ₹45,800)
+ Not every US programme asks for the GRE, so check each programme's admissions page before you book. If none of your shortlisted programmes needs it, you save the whole fee.
+ Read next: MS in the USA cost for Indian students · when to take the GRE for Fall 2027
+
+## When should I take the GRE for a US master's? Aim to have your score well before your first application deadline, so you have room for a second attempt if you need one. Our USA Fall 2027 timeline sets out what to do each month. If you are short on time, our online GRE coaching runs as a 6-week live course.
+
+## Do I also need TOEFL or IELTS? Usually yes. The GRE tests reasoning, not English, and most US universities ask for a separate English test. In India, the TOEFL iBT costs ₹15,729 , IELTS ₹19,000 until 31 December 2026 (IDP has proposed ₹20,900 from 2027) and PTE Academic ₹18,900; see our English test comparison for which one your universities accept.
+
+## Official sources Figures on this page were checked on 15 Dec 2026. Fees change, so always confirm the current amount on the official site before you pay.
+
+- ETS: GRE General Test fees (India site)
+- ETS India: GRE General Test
+- ETS India: payment, refund and cancellation terms
+- European Central Bank: euro reference exchange rates
+
+FAQ
+Q: What is the GRE exam fee in India in rupees?
+A: ETS charges $249 for the GRE General Test in India, about ₹22,900 at ₹92 per US dollar (ECB reference rates, 15 December 2026). ETS India says online registrants may be offered the option to pay in rupees; the amount shown at checkout is what you pay.
+Q: Is GST added to the GRE fee in India?
+A: ETS says its test fees include sales, use, value-added and similar taxes, except in a list of countries where tax is added at checkout. India is not on that list, so the $249 shown should be the full test fee.
+Q: How much is the GRE rescheduling fee?
+A: Rescheduling the GRE General Test costs $55 (about ₹5,100) for test takers outside China. Changing your test centre also costs $55.
+Q: Do I get a refund if I cancel the GRE?
+A: Yes, half of it. Under the ETS India payment, refund and cancellation terms, cancelling at least 4 days before your test date refunds 50% of the test fee, about $124.50. For a Saturday test, the deadline is the Tuesday before. Later cancellations get no refund.
+Q: How much does it cost to send GRE scores to more universities?
+A: The test fee covers score reports to up to 4 programmes. Each Additional Score Report after that costs $40 (about ₹3,700) per recipient.
