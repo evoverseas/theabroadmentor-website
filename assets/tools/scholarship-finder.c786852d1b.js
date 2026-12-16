@@ -6,5 +6,5 @@ function u(){var c=g('sf-c').value,l=g('sf-l').value,k=g('sf-k').value,x=g('sf-o
 R.forEach(function(r){var ok=has(r,'data-c',c)&&has(r,'data-l',l)&&has(r,'data-k',k)&&!(x&&r.getAttribute('data-s')==='closed');r.hidden=!ok;r.style.display=ok?'':'none';if(ok)n++});
 o('sum').textContent=n?n+' of '+R.length+' scholarships match. They are listed in the table below.':'No scholarships match these filters. Try "All" for one of them.';
 var cn=c?g('sf-c').selectedOptions[0].text:'any country',ln=l?g('sf-l').selectedOptions[0].text:'any level';
-o('wa').href='https://ig.me/m/alishatheabroadmentor?text='+encodeURIComponent('Hi The Abroad Mentor, please help me find scholarships.\nCountry: '+cn+'\nLevel: '+ln+'\nMy marks: \nFrom Telangana? ')}
+o('wa').href='https://wa.me/918309713212?text='+encodeURIComponent('Hi The Abroad Mentor, please help me find scholarships.\nCountry: '+cn+'\nLevel: '+ln+'\nMy marks: \nFrom Telangana? ')}
 b.addEventListener('change',u);u()})();

@@ -48,7 +48,7 @@
     items.forEach(function (s) { html += "<li><a href=\"/" + s + ".html\">" + (T[s] || s.replace(/-/g, " ")) + "</a></li>"; });
     html += "</ul><p class=\"ab-note\">This is a reading list, not a verdict. Admission and visa decisions depend on your full profile and the rules on the day you apply.</p>";
     var msg = "Hi The Abroad Mentor, I used the options checker.\nLevel: " + label(f.edu) + "\nCountry: " + label(f.country) + "\nBudget: " + label(f.budget) + "\nEnglish test: " + label(f.english) + "\nPlease advise on next steps.";
-    html += "<p><a class=\"btn btn--ig btn--block\" href=\"https://ig.me/m/alishatheabroadmentor?text=" + encodeURIComponent(msg) + "\" rel=\"noopener\">Talk it through on Instagram</a></p>";
+    html += "<p><a class=\"btn btn--wa btn--block\" href=\"https://wa.me/918309713212?text=" + encodeURIComponent(msg) + "\" rel=\"noopener\">Talk it through on WhatsApp</a></p>";
     out.innerHTML = html; out.hidden = false;
     out.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });

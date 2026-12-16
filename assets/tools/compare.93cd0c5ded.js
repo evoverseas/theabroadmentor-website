@@ -10,6 +10,6 @@ out.innerHTML=a.length>1?h:'<p>Choose at least two different countries.</p>';
 var dl=out.querySelectorAll('dl,dd');[].forEach.call(dl,function(e){e.style.margin=e.tagName==='DD'?'0 0 10px':'0'});
 sum.textContent=a.length>1?'Comparing '+a.map(function(k){return N[k]}).join(', ')+'.':'';
 try{if(a.length>1)history.replaceState(null,'','#'+a.join('-vs-'))}catch(e){}
-wa.href='https://ig.me/m/alishatheabroadmentor?text='+encodeURIComponent('Hi The Abroad Mentor, I am comparing '+a.map(function(k){return N[k]}).join(' vs ')+' for my master\'s. Please help me choose.\nMy budget: \nMy course: ')}
+wa.href='https://wa.me/918309713212?text='+encodeURIComponent('Hi The Abroad Mentor, I am comparing '+a.map(function(k){return N[k]}).join(' vs ')+' for my master\'s. Please help me choose.\nMy budget: \nMy course: ')}
 function fh(){var m=(location.hash||'').slice(1).split('-vs-').filter(function(k){return R[k]});if(m.length>1)S.forEach(function(s,i){s.value=m[i]||''})}
 window.addEventListener('hashchange',function(){fh();u()});S.forEach(function(s){s.addEventListener('change',u)});fh();u()})();

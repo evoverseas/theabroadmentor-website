@@ -27,7 +27,7 @@
       var html, summary;
       if (stop.length) {
         summary = 'Probably not a fit: ' + stop.join(' ');
-        html = '<p><strong>Probably not a fit right now.</strong></p><ul><li>' + stop.join('</li><li>') + '</li></ul><p>Ask us on Instagram about other scholarships and education loans.</p>';
+        html = '<p><strong>Probably not a fit right now.</strong></p><ul><li>' + stop.join('</li><li>') + '</li></ul><p>Ask us on WhatsApp about other scholarships and education loans.</p>';
       } else {
         var s = SCHEME[key];
         summary = 'May fit: ' + s.name + '. Status: ' + s.status + '.';
@@ -37,6 +37,6 @@
       var msg = 'Hi The Abroad Mentor, please check my Telangana overseas scholarship eligibility.\nCategory: ' + label('tgc_cat') +
         '\nFamily income: ' + label('tgc_inc') + '\nGraduation marks: ' + label('tgc_marks') +
         '\nAdmission: ' + label('tgc_adm') + '\nCountry: ' + label('tgc_country') + '\nChecker result: ' + summary;
-      $('tgc_wa').href = 'https://ig.me/m/alishatheabroadmentor?text=' + encodeURIComponent(msg);
+      $('tgc_wa').href = 'https://wa.me/918309713212?text=' + encodeURIComponent(msg);
     });
   })();

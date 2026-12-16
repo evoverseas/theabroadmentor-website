@@ -89,7 +89,7 @@ msg.textContent = t;
 msg.className = "fmsg " + cls;
 if (link) {
 var a = d.createElement("a");
-a.className = "btn btn--ig btn--block"; a.href = link.href; a.rel = "noopener"; a.target = "_blank";
+a.className = "btn btn--block " + (/wa\.me/.test(link.href) ? "btn--wa" : "btn--ig"); a.href = link.href; a.rel = "noopener"; a.target = "_blank";
 a.textContent = link.text;
 msg.appendChild(d.createElement("br"));
 msg.appendChild(a);
@@ -125,13 +125,14 @@ btn.disabled = true; say("Sending...", "ok");
 v.page = location.pathname;
 fetch(ep, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(v) })
 .then(function () { say("Thank you. We have your details and will get back to you soon.", "ok"); f.reset(); })
-.catch(function () { say("Could not send. Please try again, or message us on Instagram.", "err", ig ? { href: ig, text: "Message on Instagram" } : null); })
+.catch(function () { say("Could not send. Please try again, or message us on WhatsApp.", "err", wa ? { href: "https://wa.me/" + wa, text: "Message on WhatsApp" } : null); })
 .then(function () { btn.disabled = false; });
 return;
 }
 if (wa) {
-say("Opening WhatsApp with your details filled in...", "ok");
-w.open("https://wa.me/" + wa + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+var wu = "https://wa.me/" + wa + "?text=" + encodeURIComponent(text);
+say("WhatsApp is opening with your details filled in. Press send and we reply there.", "ok", { href: wu, text: "WhatsApp did not open? Tap here" });
+w.open(wu, "_blank", "noopener");
 return;
 }
 var copied = copy(text);

@@ -42,7 +42,7 @@ o('leg').innerHTML=lg.map(function(e){return '<span class="pill"><i style="displ
 o('fx').textContent='Rupees at ₹'+fx.toFixed(2)+' per '+SY[c]+'1 (ECB reference rates, 15 Dec 2026'+(c==='AED'?', via the US dollar at AED 3.6725':'')+').';
 o('funds').innerHTML=funds(d,op,lv,y,tu,fx,c);o('excl').textContent='Not included: '+d.z+'.';
 var k=o('guide');k.href='/'+d.k+'.html';k.textContent='Where these figures come from: our '+d.n.replace('the ','')+' cost guide';
-o('wa').href='https://ig.me/m/alishatheabroadmentor?text='+encodeURIComponent('Hi The Abroad Mentor, please check my study abroad budget.\nCountry: '+d.n+'\nLevel: '+(lv==='m'?"Master's":"Bachelor's")+'\nOption: '+op[0]+'\nLength: '+y+' years\nEstimated total: '+R([lo,hi])+'\nMy budget: ')}
+o('wa').href='https://wa.me/918309713212?text='+encodeURIComponent('Hi The Abroad Mentor, please check my study abroad budget.\nCountry: '+d.n+'\nLevel: '+(lv==='m'?"Master's":"Bachelor's")+'\nOption: '+op[0]+'\nLength: '+y+' years\nEstimated total: '+R([lo,hi])+'\nMy budget: ')}
 function funds(d,op,lv,y,tu,fx,c){var t1=tu?' plus the first year’s tuition (about '+R(tu)+')':' plus the first year’s tuition';
 switch(d.f){
 case 'uk':var m=op[2][0]===18840?1570:1203,mo=Math.min(9,Math.round(y*12));return '<strong>'+N(m*mo,'GBP')+'</strong> for living costs ('+N(m,'GBP')+' a month × '+mo+' months, about '+L(m*mo*fx)+')'+t1+', held for 28 days. Applications from 30 Nov 2026 (GOV.UK).';
