@@ -5,17 +5,17 @@ try{T=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){T={}}
 function sv(){try{localStorage.setItem(K,JSON.stringify(T))}catch(e){}}
 function g(i){return document.getElementById(i)}function o(k){return b.querySelector('[data-o="'+k+'"]')}
 function U(k){var u=D.S[k][0];return u.indexOf('http')===0?u:'https://theabroadmentor.in/'+u+'.html'}
-function E(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-var st=document.createElement('style');st.textContent='@media print{body *{visibility:hidden!important}#ck-out,#ck-out *{visibility:visible!important}#ck-out{position:absolute;left:0;top:0;width:100%}#ck-out a::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}}';document.head.appendChild(st);
+function E(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+document.body.classList.add('has-ck-print');
 var NM={uk:'UK Student visa',canada:'Canada study permit',australia:'Australia Student visa (500)',germany:'Germany visa for studies',usa:'USA F-1 visa interview',ireland:'Ireland study visa'},FN={loan:'Funded by an education loan',parents:'Funded by your parents',self:'Funded by your own savings'};
 function sections(){var c=g('ck-c').value,f=(b.querySelector('input[name="ck-f"]:checked')||{}).value,S=[['Core documents',D.B[c]]];
 if(f){var x=D.F[f][c];S.push([FN[f],x?[[f+'1',x[0],x[1]]]:null])}
 if(g('ck-gap').checked)S.push(['Study gap',D.G[c]||null]);
 if(g('ck-ref').checked)S.push(['Previous visa refusal',(D.R[c]||[]).concat(D.R._all)]);
 if(g('ck-dep').checked)S.push(['Spouse or children coming with you',D.D[c]||null]);return S}
-function u(){var c=g('ck-c').value,S=sections(),h='<h3>'+NM[c]+': your checklist</h3>',n=0,d=0;T[c]=T[c]||{};
-S.forEach(function(s){h+='<p><strong>'+s[0]+'</strong></p>';if(!s[1]||!s[1].length){h+='<p class="tl__fine">Our guides list no specific documents for this in '+NM[c]+'. Check the official page linked in the core documents.</p>';return}
-h+='<ul class="ab-check">';s[1].forEach(function(it){var id=it[0],on=!!T[c][id];n++;if(on)d++;h+='<li><label><input type="checkbox" data-id="'+id+'"'+(on?' checked':'')+'> '+E(it[1])+'</label> <small>(<a href="'+U(it[2])+'"'+(D.S[it[2]][0].indexOf('http')===0?' rel="noopener"':'')+'>'+D.S[it[2]][1]+'</a>)</small></li>'});h+='</ul>'});
+function u(){var c=g('ck-c').value,S=sections(),h='<h3>'+E(NM[c])+': your checklist</h3>',n=0,d=0;if(!Object.prototype.hasOwnProperty.call(T,c)||!T[c]||typeof T[c]!=='object')T[c]=Object.create(null);
+S.forEach(function(s){h+='<p><strong>'+E(s[0])+'</strong></p>';if(!s[1]||!s[1].length){h+='<p class="tl__fine">Our guides list no specific documents for this in '+E(NM[c])+'. Check the official page linked in the core documents.</p>';return}
+h+='<ul class="ab-check">';s[1].forEach(function(it){var id=it[0],on=!!T[c][id];n++;if(on)d++;h+='<li><label><input type="checkbox" data-id="'+E(id)+'"'+(on?' checked':'')+'> '+E(it[1])+'</label> <small>(<a href="'+E(U(it[2]))+'"'+(D.S[it[2]][0].indexOf('http')===0?' rel="noopener"':'')+'>'+E(D.S[it[2]][1])+'</a>)</small></li>'});h+='</ul>'});
 o('list').innerHTML=h;o('prog').textContent=d+' of '+n+' ticked. Ticks are saved on this device only.'}
 function text(){var c=g('ck-c').value,out=NM[c]+' checklist (theabroadmentor.in)\n';sections().forEach(function(s){out+='\n'+s[0]+'\n';(s[1]||[]).forEach(function(it){out+=(T[c][it[0]]?'[x] ':'[ ] ')+it[1]+'\n    Source: '+U(it[2])+'\n'});if(!s[1]||!s[1].length)out+='- No specific documents in our guides; check the official page.\n'});return out+'\nConfirm every item on the official site before you apply.\n'}
 function msg(t){o('msg').textContent=t}

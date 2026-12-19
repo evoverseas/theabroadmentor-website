@@ -31,10 +31,12 @@
   };
   var WITHOUT = { UK: "study-in-uk-without-ielts", Canada: "study-in-canada-without-ielts", Germany: "study-in-germany-without-ielts", Australia: "study-in-australia-without-ielts", Dubai: "study-in-dubai-without-ielts" };
   var T = {};
+  var base = location.pathname.indexOf("/theabroadmentor-website/") === 0 ? "/theabroadmentor-website/" : "/";
+  function escHtml(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
   var f = document.getElementById("elig");
   var out = document.getElementById("elig-out");
   if (!f || !out) return;
-  fetch("/theabroadmentor-website/assets/tools/titles.json").then(function (r) { return r.json(); }).then(function (j) { T = j; }).catch(function () {});
+  fetch(base + "assets/tools/titles.json").then(function (r) { return r.json(); }).then(function (j) { T = j && typeof j === "object" ? j : {}; }).catch(function () {});
   function label(sel) { return sel.options[sel.selectedIndex].text; }
   f.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -42,10 +44,13 @@
     if (!edu || !ctry || !bud || !eng) { out.hidden = false; out.innerHTML = "<p><strong>Please answer all 4 questions.</strong></p>"; return; }
     var list = [].concat(C[ctry] || [], EDU[edu] || [], BUD[bud] || [], ENG[eng] || []);
     if (eng === "without" && WITHOUT[ctry]) list.unshift(WITHOUT[ctry]);
-    var seen = {}, items = [];
-    list.forEach(function (s) { if (!seen[s]) { seen[s] = 1; items.push(s); } });
+    var seen = Object.create(null), items = [];
+    list.forEach(function (s) { if (/^[a-z0-9-]+$/.test(s) && !seen[s]) { seen[s] = 1; items.push(s); } });
     var html = "<h3>Start with these guides</h3><ul class=\"ab-check\">";
-    items.forEach(function (s) { html += "<li><a href=\"/" + s + ".html\">" + (T[s] || s.replace(/-/g, " ")) + "</a></li>"; });
+    items.forEach(function (s) {
+      var title = Object.prototype.hasOwnProperty.call(T, s) ? T[s] : s.replace(/-/g, " ");
+      html += "<li><a href=\"" + base + s + ".html\">" + escHtml(title) + "</a></li>";
+    });
     html += "</ul><p class=\"ab-note\">This is a reading list, not a verdict. Admission and visa decisions depend on your full profile and the rules on the day you apply.</p>";
     var msg = "Hi The Abroad Mentor, I used the options checker.\nLevel: " + label(f.edu) + "\nCountry: " + label(f.country) + "\nBudget: " + label(f.budget) + "\nEnglish test: " + label(f.english) + "\nPlease advise on next steps.";
     html += "<p><a class=\"btn btn--wa btn--block\" href=\"https://wa.me/918309713212?text=" + encodeURIComponent(msg) + "\" rel=\"noopener\">Talk it through on WhatsApp</a></p>";

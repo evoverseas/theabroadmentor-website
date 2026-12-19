@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; frame-src 'none'; base-uri 'self'; object-src 'none'; manifest-src 'self'">
 <title>IELTS vs PTE vs TOEFL vs Duolingo (2027): Which to Take</title>
 <meta name="description" content="Compare IELTS (₹20,900 from 1 Jan 2027), PTE (₹18,900), TOEFL iBT 1–6 scale (₹15,729) &amp; Duolingo (US$70) on speed, scoring and UK, AU, CA &amp; US visa rules.">
 <meta name="robots" content="noindex, nofollow">
@@ -38,7 +40,7 @@
 </head>
 <body class="has-side">
 <a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false"><defs>
 <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c2.2.9 2.2.6 2.6.6s1.4-.6 1.6-1.1.2-1 .1-1.1-.2-.2-.5-.3z"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
 <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 1.8a4 4 0 0 0-4 4v8.4a4 4 0 0 0 4 4h8.4a4 4 0 0 0 4-4V7.8a4 4 0 0 0-4-4z"/></symbol>
@@ -100,20 +102,21 @@
 <p class="formcard-sub">Share your target countries &amp; deadline for a straight recommendation before paying an exam fee.</p>
 <form id="enquiry" method="post" novalidate data-endpoint="https://script.google.com/macros/s/AKfycbxvdUdZJDAIbYjM1OaZF96iTb5oh81VK5Z6TWtS9eNxSVWYm6nwPkOK5N0Be_56ga6c/exec" data-wa="918309713212" data-ig="https://ig.me/m/alishatheabroadmentor" data-ig-handle="alishatheabroadmentor" data-brand="The Abroad Mentor" data-form="guide-ielts" action="#">
 <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-<div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Student or parent name" required></div>
-<div class="fld"><label for="f-phone">WhatsApp / mobile number</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit number" required></div>
+<div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Student or parent name" required maxlength="80"></div>
+<div class="fld"><label for="f-phone">WhatsApp / mobile number</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit number" required maxlength="20"></div>
 <div class="fld"><label for="f-country">Country of interest</label><select id="f-country" name="country"><option value="Not sure yet" selected>Not sure yet</option><option value="USA">USA</option><option value="UK">UK</option><option value="Canada">Canada</option><option value="Australia">Australia</option><option value="Germany">Germany</option><option value="Ireland">Ireland</option><option value="France">France</option><option value="Netherlands">Netherlands</option><option value="Dubai (UAE)">Dubai (UAE)</option><option value="Other">Other</option></select></div>
 <details class="form-more">
 <summary>Add intake, email or mock score (optional)</summary>
 <div class="form-more__body">
 <div class="fld"><label for="f-intake">Target intake</label><select id="f-intake" name="intake"><option value="Not sure yet">Not sure yet</option><option>Spring 2027 (Jan to Mar)</option><option>Fall 2027 (Aug to Oct)</option><option>2028 or later</option></select></div>
-<div class="fld"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
-<div class="fld"><label for="f-msg">Target countries, deadline &amp; test plan <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" rows="2" placeholder="e.g., UK + Canada Fall 2027, comparing IELTS vs PTE"></textarea></div>
+<div class="fld"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+<div class="fld"><label for="f-msg">Target countries, deadline &amp; test plan <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" rows="2" placeholder="e.g., UK + Canada Fall 2027, comparing IELTS vs PTE" maxlength="1000"></textarea></div>
 </div>
 </details>
 <button class="btn btn--block" type="submit">Find the right test for my shortlist</button>
+<p class="form-consent">By sending, you agree we may contact you about your study plans. <a href="/theabroadmentor-website/privacy-policy.html">Privacy policy</a></p>
 <div class="fmsg" role="status" aria-live="polite"></div>
-<p class="privacy-note"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>No spam or third-party sharing. We reply on WhatsApp. No admission or visa outcome is guaranteed.</span></p>
+<p class="privacy-note"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>Saved securely for The Abroad Mentor to reply, usually on WhatsApp. We never sell your data. No admission or visa outcome is guaranteed.</span></p>
 </form>
 </section>
 </div>
@@ -190,7 +193,7 @@
 <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html" rel="noopener">IRCC: PGWP language requirements</a></li>
 </ul>
 </section>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="k-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol><symbol id="k-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></symbol></defs></svg>
+<svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false"><defs><symbol id="k-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol><symbol id="k-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></symbol></defs></svg>
 </div>
 <aside class="sources sources--line" aria-label="Last checked"><p><span class="chk">Updated <time datetime="2026-12-19">19 Dec 2026</time></span> Verified against IDP, ETS, Pearson, Duolingo, GOV.UK, Home Affairs and IRCC. <a href="/theabroadmentor-website/editorial-policy.html">How we check facts</a></p></aside>
 <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Which is easier, IELTS or PTE?</summary><div class="a"><p>It depends on your strengths. PTE is fully computer-scored and fast, which suits confident typists; IELTS uses a face-to-face human examiner for speaking, which many students prefer.</p></div></details><details><summary>What changed in the TOEFL iBT in 2026?</summary><div class="a"><p>ETS launched the updated TOEFL iBT on 21 January 2026. Scores use a 1–6 scale in 0.5-point steps aligned to CEFR (4.0 ≈ IELTS 6.0, 4.5 ≈ 6.5, 5.0 ≈ 7.0, 5.5 ≈ 7.5, 6.0 ≈ 8.0–9.0). Reading and Listening are adaptive, the test runs about two hours, results arrive in 72 hours or less, and a 0–120 estimate is shown until January 2028.</p></div></details><details><summary>How much do IELTS, PTE, TOEFL and Duolingo cost in India in 2027?</summary><div class="a"><p>IELTS Academic/GT is ₹19,000 booked by 31 Dec 2026 and ₹20,900 from 1 Jan 2027 (UKVI ₹21,150). PTE Academic is ₹18,900 (incl. GST). TOEFL iBT lists ₹15,729 base on ETS India (confirm GST at checkout). Duolingo is US$70 online.</p></div></details><details><summary>Which English test do I need for a UK student visa?</summary><div class="a"><p>Degree-level courses need CEFR B2 across four skills. You can prove it via a Home Office-approved SELT (such as IELTS for UKVI) or through a university assessment if your university is a sponsored Higher Education Provider.</p></div></details><details><summary>Is the Duolingo English Test accepted in the UK or Australia?</summary><div class="a"><p>Some UK universities accept it for admission, but DET is not a UKVI SELT, and Australia does not accept at-home online tests for Subclass 500 visas. Confirm on each university and visa site.</p></div></details><details><summary>How long are English test scores valid?</summary><div class="a"><p>IELTS, PTE, Duolingo and TOEFL scores are generally valid for 2 years from the test date.</p></div></details></section>
@@ -215,7 +218,7 @@
 <p>Takes under a minute. Parents welcome.</p>
 <a class="btn btn--block" href="#enquire" data-focus-enquire data-open-more>Jump to the test check form<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a class="btn btn--wa btn--block" href="https://wa.me/918309713212?text=Hi%20The%20Abroad%20Mentor%2C%20please%20help%20me%20choose%20between%20IELTS%2C%20PTE%2C%20TOEFL%20and%20Duolingo." rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Or message +91 83097 13212</a>
-<p class="privacy-note"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>No spam or third-party sharing. No admission or visa outcome is guaranteed.</span></p>
+<p class="privacy-note"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>No spam, and we never sell your data. No admission or visa outcome is guaranteed.</span></p>
 </div>
 </div></div></section>
 <dialog class="sheet" id="tocsheet" aria-labelledby="tocsheet-h"><div class="sheet-h"><p id="tocsheet-h">On this page</p><button class="sheet-x" type="button" aria-label="Close">&times;</button></div><nav class="toc" aria-label="Sections"><ol><li><a href="#compare">4 tests side by side</a></li><li><a href="#toefl">TOEFL iBT 1–6 scale</a></li><li><a href="#which">Visa acceptance by country</a></li><li><a href="#scores">Score concordance table</a></li><li><a href="#tips">Prep tips</a></li><li><a href="#cheapest">Fees in India compared</a></li><li><a href="#official-sources">Official sources</a></li></ol></nav></dialog>

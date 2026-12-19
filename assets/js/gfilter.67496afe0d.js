@@ -1,5 +1,5 @@
 (function () {
-var d = document, w = window;
+var d = document;
 [].forEach.call(d.querySelectorAll(".gfilter"), function (gf) {
 var box = d.getElementById(gf.getAttribute("data-for"));
 if (!box) return;
@@ -22,16 +22,30 @@ if (!is404) d.body.classList.toggle("filtering", !!on);
 if (none) none.hidden = !on || n > 0;
 cnt.innerHTML = on ? "<b>" + n + "</b> matching " + (n === 1 ? "guide" : "guides") : "";
 };
+var chips = [].slice.call(gf.querySelectorAll(".fchip"));
 gf.addEventListener("click", function (e) {
 var b = e.target.closest(".fchip"); if (!b) return;
-st[b.getAttribute("data-k")] = b.getAttribute("data-v");
-[].forEach.call(gf.querySelectorAll('.fchip[data-k="' + b.getAttribute("data-k") + '"]'), function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+var bk = b.getAttribute("data-k");
+st[bk] = b.getAttribute("data-v");
+chips.forEach(function (x) { if (x.getAttribute("data-k") === bk) x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
 run();
 });
 inp.addEventListener("input", function () { typed = true; run(); });
 var u = new URLSearchParams(location.search);
-inp.value = u.get("q") || (is404 ? decodeURIComponent(location.pathname).replace(/\.html$|[\/_-]+/g, " ").replace(/\b(html|www|the|and|for|in|of|to|from|study|abroad|india|indian|students?)\b/g, " ").replace(/\s+/g, " ").trim() : "");
-["c", "t"].forEach(function (k) { var b = gf.querySelector('.fchip[data-k="' + k + '"][data-v="' + (u.get(k) || "") + '"]'); if (b && u.get(k)) b.click(); });
+var pathQ = "";
+if (is404) {
+  try { pathQ = decodeURIComponent(location.pathname); } catch (eDec) { pathQ = location.pathname; }
+  pathQ = pathQ.replace(/\.html$|[\/_-]+/g, " ").replace(/\b(html|www|the|and|for|in|of|to|from|study|abroad|india|indian|students?)\b/g, " ").replace(/\s+/g, " ").trim();
+}
+inp.value = u.get("q") || pathQ;
+["c", "t"].forEach(function (k) {
+  var val = u.get(k) || "";
+  if (!val) return;
+  var b = chips.filter(function (x) {
+    return x.getAttribute("data-k") === k && x.getAttribute("data-v") === val;
+  })[0];
+  if (b) b.click();
+});
 gf.hidden = false;
 run();
 });

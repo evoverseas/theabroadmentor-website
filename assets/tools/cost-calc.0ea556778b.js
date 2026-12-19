@@ -33,12 +33,12 @@ rows.forEach(function(r){var once=/\(once\)/.test(r[0]);y1lo+=once?r[1][0]:r[1][
 o('total').textContent=R([lo,hi]);o('y1').textContent=R([y1lo,y1hi]);
 o('miss').hidden=!!tu;
 var h='';rows.forEach(function(r){h+='<tr><th scope="row">'+r[0]+'</th><td data-label="In rupees">'+R(r[1])+'</td><td data-label="Figure used">'+r[2]+'</td></tr>'});o('rows').innerHTML=h;
-var s=mid.t+mid.l+mid.x||1,bar=o('bar'),seg=[['t','Tuition','var(--brand,#0e5a63)'],['l','Living','var(--gold,#f2a93b)'],['x','Visa, insurance and other','var(--ink,#0f2a30)']],bh='',lg=[];
-seg.forEach(function(q){var p=Math.round(mid[q[0]]/s*100);if(p>0){bh+='<span title="'+q[1]+' '+p+'%"></span>';lg.push([q,p])}});bar.innerHTML=bh;
-var sp=bar.querySelectorAll('span');bar.style.cssText='display:flex;height:18px;border-radius:999px;overflow:hidden;background:#fff;margin:6px 0 8px';
-lg.forEach(function(e,i){sp[i].style.cssText='display:block;height:100%;width:'+e[1]+'%;background:'+e[0][2]});
+var s=mid.t+mid.l+mid.x||1,bar=o('bar'),seg=[['t','Tuition','t'],['l','Living','l'],['x','Visa, insurance and other','x']],bh='',lg=[];
+seg.forEach(function(q){var p=Math.round(mid[q[0]]/s*100);if(p>0){bh+='<span class="cc-seg cc-seg--'+q[2]+'" title="'+q[1]+' '+p+'%"></span>';lg.push([q,p])}});bar.innerHTML=bh;
+var sp=bar.querySelectorAll('span');bar.className='cc-bar';
+lg.forEach(function(e,i){sp[i].style.width=e[1]+'%'});
 bar.setAttribute('aria-label','Cost split (middle of each range): '+lg.map(function(e){return e[0][1]+' '+e[1]+'%'}).join(', '));
-o('leg').innerHTML=lg.map(function(e){return '<span class="pill"><i style="display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:'+e[0][2]+'"></i>'+e[0][1]+': '+e[1]+'%</span>'}).join('');
+o('leg').innerHTML=lg.map(function(e){return '<span class="pill"><i class="cc-dot cc-dot--'+e[0][2]+'"></i>'+e[0][1]+': '+e[1]+'%</span>'}).join('');
 o('fx').textContent='Rupees at ₹'+fx.toFixed(2)+' per '+SY[c]+'1 (ECB reference rates, 15 Dec 2026'+(c==='AED'?', via the US dollar at AED 3.6725':'')+').';
 o('funds').innerHTML=funds(d,op,lv,y,tu,fx,c);o('excl').textContent='Not included: '+d.z+'.';
 var k=o('guide');k.href='/theabroadmentor-website/'+d.k+'.html';k.textContent='Where these figures come from: our '+d.n.replace('the ','')+' cost guide';

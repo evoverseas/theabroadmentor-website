@@ -6,6 +6,7 @@
       bc: { name: 'Mahatma Jyotiba Phule Overseas Vidya Nidhi (BC/EBC)', href: 'mahatma-jyotiba-phule-overseas-scholarship-bc-telangana.html', status: 'Closed (last date was 31 Oct 2026); the next window is not announced yet' },
       min: { name: "CM's Overseas Scholarship (minorities)", href: 'cm-overseas-scholarship-minorities-telangana.html', status: 'Open until 31 Dec 2026, 5 PM, for students admitted between 1 Jul and 31 Dec 2026' }
     };
+    function escHtml(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
     function label(id) { var s = $(id); return s.value ? s.options[s.selectedIndex].text : ''; }
     $('tgc_go').addEventListener('click', function () {
       var ids = ['tgc_cat', 'tgc_inc', 'tgc_marks', 'tgc_adm', 'tgc_country'], out = $('tgc_out');
@@ -27,11 +28,11 @@
       var html, summary;
       if (stop.length) {
         summary = 'Probably not a fit: ' + stop.join(' ');
-        html = '<p><strong>Probably not a fit right now.</strong></p><ul><li>' + stop.join('</li><li>') + '</li></ul><p>Ask us on WhatsApp about other scholarships and education loans.</p>';
+        html = '<p><strong>Probably not a fit right now.</strong></p><ul><li>' + stop.map(escHtml).join('</li><li>') + '</li></ul><p>Ask us on WhatsApp about other scholarships and education loans.</p>';
       } else {
         var s = SCHEME[key];
         summary = 'May fit: ' + s.name + '. Status: ' + s.status + '.';
-        html = '<p><strong>May fit: <a href="' + s.href + '">' + s.name + '</a></strong><br>Status: ' + s.status + '.</p><ul><li>' + todo.join('</li><li>') + '</li></ul>';
+        html = '<p><strong>May fit: <a href="' + escHtml(s.href) + '">' + escHtml(s.name) + '</a></strong><br>Status: ' + escHtml(s.status) + '.</p><ul><li>' + todo.map(escHtml).join('</li><li>') + '</li></ul>';
       }
       out.innerHTML = html; out.hidden = false;
       var msg = 'Hi The Abroad Mentor, please check my Telangana overseas scholarship eligibility.\nCategory: ' + label('tgc_cat') +

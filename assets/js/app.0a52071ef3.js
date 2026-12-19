@@ -1,5 +1,6 @@
 (function () {
 var d = document, w = window, root = d.documentElement;
+var formLoadedAt = Date.now();
 var reduce = w.matchMedia && w.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var hdr = d.querySelector(".hdr");
 var prog = d.querySelector(".progress i"), body = d.querySelector(".art-body"), ticking = false;
@@ -45,7 +46,7 @@ dds.forEach(function (x) { if (x.open) { x.open = false; x.querySelector("summar
 });
 var links = [].slice.call(d.querySelectorAll(".toc a[href^='#']"));
 if (links.length && "IntersectionObserver" in w) {
-var map = {};
+var map = Object.create(null);
 links.forEach(function (a) { var id = a.getAttribute("href").slice(1); (map[id] = map[id] || []).push(a); });
 var heads = Object.keys(map).map(function (id) { return d.getElementById(id); }).filter(Boolean);
 var current = null;
@@ -104,58 +105,100 @@ var sel = pb.getAttribute("data-prefill-from"), summary = "";
 if (sel) {
 var parts = [];
 sel.split(",").forEach(function (q) {
+try {
 var el = d.querySelector(q.trim());
 if (el && el.textContent.trim()) parts.push(el.textContent.replace(/\s+/g, " ").trim().slice(0, 140));
+} catch (eSel) {}
 });
 summary = parts.join(" | ");
 }
-msgEl.value = label + (summary ? ": " + summary : "");
+msgEl.value = (label + (summary ? ": " + summary : "")).slice(0, 1000);
 var more = target.querySelector(".form-more");
 if (more) more.open = true;
 target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
 var nm = d.getElementById("f-name");
 if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, reduce ? 0 : 350);
 });
+function isSafeSameSitePath(u, rejectThankYou) {
+  if (typeof u !== "string" || !u) return false;
+  if (/[\x00-\x1f\x7f\\]/.test(u)) return false;
+  if (!/^\/(?![\/\\])/.test(u)) return false;
+  if (rejectThankYou && u.indexOf("thank-you") !== -1) return false;
+  try {
+    var bu = new URL(u, location.origin);
+    return bu.origin === location.origin && (bu.protocol === "https:" || bu.protocol === "http:");
+  } catch (eU) { return false; }
+}
+function cleanText(s, max, keepNewlines) {
+  var out = String(s == null ? "" : s).replace(/\r\n?/g, "\n");
+  out = out.replace(keepNewlines ? /[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/g : /[\x00-\x1f\x7f]/g, "");
+  return out.trim().slice(0, max);
+}
+function neutralizeFormula(s) {
+  var out = String(s == null ? "" : s);
+  return /^[=+\-@\t\r]/.test(out) ? "'" + out : out;
+}
+function cleanCell(s, max, keepNewlines) {
+  return neutralizeFormula(cleanText(s, max, keepNewlines));
+}
+function allowedSelectValue(sel, val, fallback) {
+  if (!sel || sel.tagName !== "SELECT") return cleanText(val, 40, false) || fallback;
+  var opts = sel.options;
+  for (var i = 0; i < opts.length; i++) {
+    if (opts[i].value === val) return val;
+  }
+  return fallback;
+}
 var tyRoot = d.getElementById("ty-root");
 if (tyRoot) {
   try {
     var rawTy = sessionStorage.getItem("tam_thanks");
+    try { sessionStorage.removeItem("tam_thanks"); } catch (eRm) {}
     var data = rawTy ? JSON.parse(rawTy) : null;
-    if (data && (!data.ts || (Date.now() - data.ts) < 7200000)) {
+    if (data && typeof data === "object" && typeof data.ts === "number" && (Date.now() - data.ts) < 7200000) {
       var tyTitle = d.getElementById("ty-title");
-      if (tyTitle && data.firstName) tyTitle.textContent = "Thank you, " + String(data.firstName).slice(0, 40) + ".";
+      if (tyTitle && typeof data.firstName === "string" && data.firstName) {
+        tyTitle.textContent = "Thank you, " + cleanText(data.firstName, 40, false) + ".";
+      }
       var tySub = d.getElementById("ty-sub");
       if (tySub) {
-        tySub.textContent = data.via === "wa"
-          ? "We prepared your WhatsApp message. Tap below if WhatsApp did not open automatically."
-          : "We have received your details and will reply on WhatsApp soon. Want a faster reply right now?";
+        tySub.textContent = "We have received your details and will reply on WhatsApp soon. Want a faster reply right now?";
       }
       var sum = d.getElementById("ty-summary");
       if (sum) {
         var rows = [];
-        if (data.request) rows.push(["Request", data.request]);
-        if (data.country) rows.push(["Country", data.country]);
-        if (data.intake && data.intake !== "Not sure yet") rows.push(["Intake", data.intake]);
+        if (typeof data.request === "string" && data.request) rows.push(["Request", cleanText(data.request, 90, false)]);
+        if (typeof data.country === "string" && data.country) rows.push(["Country", cleanText(data.country, 40, false)]);
+        if (typeof data.intake === "string" && data.intake && data.intake !== "Not sure yet") rows.push(["Intake", cleanText(data.intake, 40, false)]);
         if (rows.length) {
           sum.textContent = "";
           rows.forEach(function (pair) {
             var item = d.createElement("div");
             var dt = d.createElement("dt"); dt.textContent = pair[0];
-            var dd = d.createElement("dd"); dd.textContent = String(pair[1]).slice(0, 100);
+            var dd = d.createElement("dd"); dd.textContent = pair[1];
             item.appendChild(dt); item.appendChild(dd); sum.appendChild(item);
           });
           sum.hidden = false;
         }
       }
       var tyWa = d.getElementById("ty-wa");
-      if (tyWa && data.waUrl && /^https:\/\/wa\.me\//.test(data.waUrl)) tyWa.href = data.waUrl;
+      if (tyWa) {
+        var waText = "Hi The Abroad Mentor, I just submitted the profile check form" +
+          (typeof data.country === "string" && data.country ? " for " + cleanText(data.country, 40, false) : "") +
+          (typeof data.intake === "string" && data.intake && data.intake !== "Not sure yet" ? " (" + cleanText(data.intake, 40, false) + ")" : "") +
+          ".";
+        tyWa.href = "https://wa.me/918309713212?text=" + encodeURIComponent(waText);
+      }
       var tyBack = d.getElementById("ty-back");
-      if (tyBack && data.backUrl && /^\/(?!\/)/.test(data.backUrl) && data.backUrl.indexOf("thank-you") === -1) {
-        tyBack.href = data.backUrl;
+      if (tyBack && isSafeSameSitePath(data.backUrl, true)) {
+        var safeBu = new URL(data.backUrl, location.origin);
+        tyBack.href = safeBu.pathname + safeBu.search + safeBu.hash;
         tyBack.textContent = "Back to previous page";
       }
     }
-  } catch (eTy) {}
+  } catch (eTy) {
+    try { sessionStorage.removeItem("tam_thanks"); } catch (eRm2) {}
+  }
 }
 var f = d.getElementById("enquiry");
 if (!f) return;
@@ -165,12 +208,13 @@ w.addEventListener("pageshow", function (ev) {
   if (b2) b2.disabled = false;
 });
 var msg = f.querySelector(".fmsg");
+var UTM_KEYS = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"];
 function say(t, cls, link) {
 msg.textContent = t;
 msg.className = "fmsg " + cls;
-if (link) {
+if (link && typeof link.href === "string" && /^https:\/\//.test(link.href)) {
 var a = d.createElement("a");
-a.className = "btn btn--block " + (/wa\.me/.test(link.href) ? "btn--wa" : "btn--ig"); a.href = link.href; a.rel = "noopener"; a.target = "_blank";
+a.className = "btn btn--block " + (/^https:\/\/wa\.me\//.test(link.href) ? "btn--wa" : "btn--ig"); a.href = link.href; a.rel = "noopener"; a.target = "_blank";
 a.textContent = link.text;
 msg.appendChild(d.createElement("br"));
 msg.appendChild(a);
@@ -188,64 +232,109 @@ return ok;
 }
 function thanksPath() {
   var attr = f.getAttribute("data-thanks");
-  if (attr) return attr;
+  if (attr && isSafeSameSitePath(attr, false)) {
+    var tu = new URL(attr, location.origin);
+    return tu.pathname + tu.search + tu.hash;
+  }
   return location.pathname.indexOf("/theabroadmentor-website/") === 0
     ? "/theabroadmentor-website/thank-you.html"
     : "/thank-you.html";
 }
-function saveThanks(v, waUrl, via, formType) {
+function saveThanks(cleanName, cleanCountry, cleanIntake) {
   var h = d.getElementById("enq-h");
-  var reqLabel = h ? h.textContent.replace(/\s+/g, " ").trim().slice(0, 90) : "Free profile check";
+  var reqLabel = h ? cleanText(h.textContent.replace(/\s+/g, " "), 90, false) : "Free profile check";
+  var rawBack = location.pathname + location.search;
+  var backUrl = isSafeSameSitePath(rawBack, true) ? rawBack.slice(0, 300) : "";
   var payload = {
-    firstName: v.name.split(/\s+/)[0].slice(0, 40),
-    country: v.country || "Not sure yet",
-    intake: v.intake || "Not sure yet",
+    firstName: cleanName.split(/\s+/)[0].slice(0, 40),
+    country: cleanCountry || "Not sure yet",
+    intake: cleanIntake || "Not sure yet",
     request: reqLabel,
-    pageTitle: (d.title || "").split("|")[0].trim().slice(0, 90),
-    backUrl: location.pathname + location.search,
-    formType: formType || "",
-    waUrl: waUrl || "",
-    via: via || "sheet",
+    backUrl: backUrl,
     ts: Date.now()
   };
   try { sessionStorage.setItem("tam_thanks", JSON.stringify(payload)); } catch (eS) {}
 }
+function clearUtmStorage() {
+  try {
+    UTM_KEYS.forEach(function (k) { sessionStorage.removeItem("tam_" + k); });
+  } catch (eCu) {}
+}
 f.addEventListener("submit", function (e) {
 e.preventDefault();
-if (f.querySelector("[name=website]").value) return; // honeypot
+var hp = f.querySelector("[name=website]");
+if (hp && hp.value) return; // honeypot
+var waitMs = 3000 - (Date.now() - formLoadedAt);
+if (waitMs > 0) { /* very fast submit (bots, or autofill): hold it, never drop a real lead */
+  if (!f.__held) { f.__held = true; setTimeout(function () { f.__held = false; formLoadedAt = 0; if (f.requestSubmit) f.requestSubmit(); else f.dispatchEvent(new Event("submit", { cancelable: true })); }, waitMs); }
+  return;
+}
 var v = {};
 new FormData(f).forEach(function (val, k) { if (k !== "website") v[k] = String(val).trim(); });
-if (!v.name) { say("Please enter your name.", "err"); f.name.focus(); return; }
-var digits = (v.phone || "").replace(/\D/g, "");
-if (digits.length < 10) { say("Please enter a 10-digit mobile / WhatsApp number.", "err"); f.phone.focus(); return; }
-var brand = f.getAttribute("data-brand");
+var cleanName = cleanText(v.name, 80, false);
+if (!cleanName) { say("Please enter your name.", "err"); f.name.focus(); return; }
+var rawPhone = String(v.phone || "").trim();
+if (!rawPhone || !/^[\d+\s()-]+$/.test(rawPhone)) {
+  say("Please enter a valid 10-digit mobile / WhatsApp number.", "err"); f.phone.focus(); return;
+}
+var cleanPhone = rawPhone.replace(/[^\d+\s]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
+if (cleanPhone.charAt(0) === "+") cleanPhone = "+" + cleanPhone.slice(1).replace(/\+/g, "");
+else cleanPhone = cleanPhone.replace(/\+/g, "");
+cleanPhone = cleanPhone.replace(/\s+/g, " ").trim();
+var digits = cleanPhone.replace(/\D/g, "");
+if (digits.length < 10 || digits.length > 15) {
+  say("Please enter a valid 10-digit mobile / WhatsApp number.", "err"); f.phone.focus(); return;
+}
+var rawEmail = String(v.email || "").trim();
+if (rawEmail && (rawEmail.length > 120 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rawEmail))) {
+  say("Please enter a valid email address, or leave it blank.", "err"); f.email.focus(); return;
+}
+var cleanEmail = cleanText(rawEmail, 120, false);
+var cleanCountry = allowedSelectValue(f.country, v.country || "Not sure yet", "Not sure yet");
+var cleanIntake = allowedSelectValue(f.intake, v.intake || "Not sure yet", "Not sure yet");
+var cleanMsg = cleanText(v.message || "", 1000, true);
+var brand = cleanText(f.getAttribute("data-brand") || "The Abroad Mentor", 80, false);
 var text = "Hi " + brand + ", I would like a free profile check.\n" +
-"Name: " + v.name + "\nPhone: " + v.phone + (v.email ? "\nEmail: " + v.email : "") +
-"\nCountry of interest: " + (v.country || "Not sure yet") + "\nIntake: " + (v.intake || "Not sure yet") +
-(v.message ? "\nMessage: " + v.message : "");
+"Name: " + cleanName + "\nPhone: " + cleanPhone + (cleanEmail ? "\nEmail: " + cleanEmail : "") +
+"\nCountry of interest: " + cleanCountry + "\nIntake: " + cleanIntake +
+(cleanMsg ? "\nMessage: " + cleanMsg : "");
 var ep = f.getAttribute("data-endpoint"), wa = f.getAttribute("data-wa"), ig = f.getAttribute("data-ig");
-var waUrl = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(text) : "";
+var waUrl = wa && /^\d{8,15}$/.test(wa) ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(text) : "";
 var dest = thanksPath();
 if (ep) {
-/* Leads go to the shared lead sheet; every row is marked as The Abroad Mentor. */
+/* Send lead to the configured endpoint; every row is tagged as The Abroad Mentor. */
 var btn = f.querySelector("button[type=submit]");
 if (btn) btn.disabled = true;
 var lead = {
-  name: v.name, phone: v.phone, email: v.email || "",
-  destination: v.country || "Not sure yet", intake: v.intake || "Not sure yet",
-  message: "[The Abroad Mentor] " + "Intake: " + (v.intake || "Not sure yet") + (v.message ? " | " + v.message : ""),
-  brand: brand, source: "The Abroad Mentor", form_type: "tam_" + (f.getAttribute("data-form") || "enquiry"),
-  page: location.pathname, source_page: location.href.split("#")[0], page_title: document.title
+  name: neutralizeFormula(cleanName),
+  phone: neutralizeFormula(cleanPhone),
+  email: neutralizeFormula(cleanEmail),
+  destination: neutralizeFormula(cleanCountry),
+  intake: neutralizeFormula(cleanIntake),
+  message: neutralizeFormula("[The Abroad Mentor] Intake: " + cleanIntake + (cleanMsg ? " | " + cleanMsg : "")),
+  brand: neutralizeFormula(brand),
+  source: neutralizeFormula("The Abroad Mentor"),
+  form_type: cleanCell("tam_" + (f.getAttribute("data-form") || "enquiry"), 60, false),
+  page: cleanCell(location.pathname, 200, false),
+  source_page: cleanCell(location.origin + location.pathname, 300, false),
+  page_title: cleanCell(d.title, 150, false)
 };
-try { ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"].forEach(function (k) {
-  var q = new URLSearchParams(location.search).get(k); if (q) sessionStorage.setItem("tam_" + k, q);
-  var s2 = sessionStorage.getItem("tam_" + k); if (s2) lead[k] = s2; }); } catch (e2) {}
+try {
+  var sp = new URLSearchParams(location.search);
+  UTM_KEYS.forEach(function (k) {
+    var q = sp.get(k);
+    if (q) sessionStorage.setItem("tam_" + k, cleanText(q, 150, false));
+    var s2 = sessionStorage.getItem("tam_" + k);
+    if (s2) lead[k] = cleanCell(s2, 150, false);
+  });
+} catch (e2) {}
 var body = JSON.stringify(lead), navigated = false;
-saveThanks(v, waUrl, "sheet", lead.form_type);
+saveThanks(cleanName, cleanCountry, cleanIntake);
 try { if (w.gtag) w.gtag("event", "generate_lead", { form_type: lead.form_type, transport_type: "beacon" }); } catch (e3) {}
 function go() {
   if (navigated) return;
   navigated = true;
+  clearUtmStorage();
   w.location.href = dest;
 }
 /* Queue immediately with sendBeacon so confirmation is instant and survives page unload. */
@@ -271,19 +360,22 @@ try {
 }
 return;
 }
-if (wa) {
-saveThanks(v, waUrl, "wa", "tam_" + (f.getAttribute("data-form") || "enquiry"));
+if (waUrl) {
+saveThanks(cleanName, cleanCountry, cleanIntake);
 w.open(waUrl, "_blank", "noopener");
 w.location.href = dest;
 return;
 }
+if (!ig || !/^https:\/\//.test(ig)) {
+  say("Could not open Instagram. Please try again later.", "err");
+  return;
+}
 var copied = copy(text);
-var handle = "@" + (f.getAttribute("data-ig-handle") || "");
-var tab = w.open(ig, "_blank");
-if (tab) { try { tab.opener = null; } catch (err) {} }
+var handle = "@" + cleanText(f.getAttribute("data-ig-handle") || "", 60, false);
+w.open(ig, "_blank", "noopener");
 say(copied
 ? "Your details are copied. Instagram is opening: paste them into a message to " + handle + " and send. We reply there."
 : "Instagram is opening. Please send " + handle + " your name, number, country and intake in a message.",
-"ok", { href: ig, text: tab ? "Instagram did not open? Tap here" : "Open Instagram to send" });
+"ok", { href: ig, text: "Instagram did not open? Tap here" });
 });
 })();
