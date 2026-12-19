@@ -93,6 +93,29 @@ target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" })
 var nm = d.getElementById("f-name");
 if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, reduce ? 0 : 350);
 });
+d.addEventListener("click", function (e) {
+var pb = e.target.closest("[data-prefill-tool]");
+if (!pb) return;
+var target = d.getElementById("enquire"), msgEl = d.getElementById("f-msg");
+if (!target || !msgEl) return;
+e.preventDefault();
+var label = pb.getAttribute("data-prefill-tool") || "Tool result";
+var sel = pb.getAttribute("data-prefill-from"), summary = "";
+if (sel) {
+var parts = [];
+sel.split(",").forEach(function (q) {
+var el = d.querySelector(q.trim());
+if (el && el.textContent.trim()) parts.push(el.textContent.replace(/\s+/g, " ").trim().slice(0, 140));
+});
+summary = parts.join(" | ");
+}
+msgEl.value = label + (summary ? ": " + summary : "");
+var more = target.querySelector(".form-more");
+if (more) more.open = true;
+target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+var nm = d.getElementById("f-name");
+if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, reduce ? 0 : 350);
+});
 var f = d.getElementById("enquiry");
 if (!f) return;
 var msg = f.querySelector(".fmsg");
