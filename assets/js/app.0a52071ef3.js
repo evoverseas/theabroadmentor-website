@@ -81,6 +81,18 @@ var shut = function () { if (sheet.open) sheet.close(); };
 tb.addEventListener("click", function (e) { e.preventDefault(); sheet.showModal(); var a = sheet.querySelector("a.on") || sheet.querySelector("a"); if (a) a.focus(); });
 sheet.addEventListener("click", function (e) { if (e.target === sheet || e.target.closest(".sheet-x,a")) shut(); });
 }
+d.addEventListener("click", function (e) {
+var trg = e.target.closest("[data-focus-enquire]");
+if (!trg) return;
+var target = d.getElementById("enquire");
+if (!target) return;
+e.preventDefault();
+var more = target.querySelector(".form-more");
+if (more && trg.hasAttribute("data-open-more")) more.open = true;
+target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+var nm = d.getElementById("f-name");
+if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, reduce ? 0 : 350);
+});
 var f = d.getElementById("enquiry");
 if (!f) return;
 var msg = f.querySelector(".fmsg");
@@ -120,13 +132,33 @@ var text = "Hi " + brand + ", I would like a free profile check.\n" +
 (v.message ? "\nMessage: " + v.message : "");
 var ep = f.getAttribute("data-endpoint"), wa = f.getAttribute("data-wa"), ig = f.getAttribute("data-ig");
 if (ep) {
+/* Leads go to the shared Abbacy lead sheet (same Apps Script). Every row is marked as The Abroad Mentor. */
 var btn = f.querySelector("button[type=submit]");
 btn.disabled = true; say("Sending...", "ok");
-v.page = location.pathname;
-fetch(ep, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(v) })
-.then(function () { say("Thank you. We have your details and will get back to you soon.", "ok"); f.reset(); })
-.catch(function () { say("Could not send. Please try again, or message us on WhatsApp.", "err", wa ? { href: "https://wa.me/" + wa, text: "Message on WhatsApp" } : null); })
-.then(function () { btn.disabled = false; });
+var lead = {
+  name: v.name, phone: v.phone, email: v.email || "",
+  destination: v.country || "Not sure yet", intake: v.intake || "Not sure yet",
+  message: "[The Abroad Mentor] " + "Intake: " + (v.intake || "Not sure yet") + (v.message ? " | " + v.message : ""),
+  brand: brand, source: "The Abroad Mentor", form_type: "tam_" + (f.getAttribute("data-form") || "enquiry"),
+  page: location.pathname, source_page: location.href.split("#")[0], page_title: document.title
+};
+try { ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"].forEach(function (k) {
+  var q = new URLSearchParams(location.search).get(k); if (q) sessionStorage.setItem("tam_" + k, q);
+  var s2 = sessionStorage.getItem("tam_" + k); if (s2) lead[k] = s2; }); } catch (e2) {}
+var body = JSON.stringify(lead), sent = false;
+var done = function () {
+  say("Thank you, " + v.name.split(" ")[0] + ". We have your details and will reply on WhatsApp soon. Want a faster reply?", "ok",
+    wa ? { href: "https://wa.me/" + wa + "?text=" + encodeURIComponent(text), text: "Message us on WhatsApp now" } : null);
+  f.reset(); btn.disabled = false;
+  try { if (w.gtag) w.gtag("event", "generate_lead", { form_type: lead.form_type }); } catch (e3) {}
+};
+try { fetch(ep, { method: "POST", headers: { "Content-Type": "text/plain;charset=UTF-8" }, body: body, keepalive: true })
+  .then(done).catch(function () {
+    if (navigator.sendBeacon && navigator.sendBeacon(ep, new Blob([body], { type: "text/plain;charset=UTF-8" }))) { done(); return; }
+    say("Could not send. Please try again, or message us on WhatsApp.", "err", wa ? { href: "https://wa.me/" + wa + "?text=" + encodeURIComponent(text), text: "Message on WhatsApp" } : null);
+    btn.disabled = false; });
+  sent = true; } catch (e4) {}
+if (!sent && navigator.sendBeacon) { navigator.sendBeacon(ep, new Blob([body], { type: "text/plain;charset=UTF-8" })); done(); }
 return;
 }
 if (wa) {
