@@ -1,1 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f7f1"/><stop offset="1" stop-color="#e1efec"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="150" cy="86" r="46" fill="#fbe3b8"/><circle cx="150" cy="86" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V179h34V268zM40 268V196h39V268zM83 268V185h45V268zM133 268V219h22V268zM159 268V178h24V268zM187 268V194h30V268zM219 268V222h28V268zM247 268V211h43V268zM290 268V221h30V268zM325 268V209h23V268zM354 268V185h46V268zM400 268V214h29V268zM430 268V182h38V268zM472 268V177h41V268zM515 268V181h44V268zM562 268V205h43V268z"/><path fill="#a8cbc6" d="M0 268V228h38V268zM40 268V221h34V268zM79 268V241h29V268zM110 268V209h24V268zM139 268V234h36V268zM181 268V233h22V268zM208 268V222h23V268zM234 268V219h32V268zM272 268V213h30V268zM302 268V220h32V268zM339 268V209h32V268zM377 268V232h28V268zM406 268V213h20V268zM428 268V215h27V268zM459 268V238h25V268zM487 268V223h19V268zM511 268V244h26V268zM537 268V216h27V268zM565 268V228h18V268zM587 268V240h26V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><path d="M60 290h70" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M210 304h50" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M330 286h90" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M470 300h60" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M120 318h40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M400 320h55" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><g transform="translate(300 268) scale(1.1) translate(-300 -268)"><path fill="#0a454c" d="M120 234V150h60V234z"/><rect x="130" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="130" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="130" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="146" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="146" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="146" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="162" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="162" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="162" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#f2a93b" d="M142 234v-22a8 8 0 0 1 16 0v22z"/><path fill="#0e5a63" d="M182 234V158h60V234z"/><rect x="192" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="192" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="192" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="208" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="208" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="208" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="224" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="224" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="224" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#c8553d" d="M204 234v-22a8 8 0 0 1 16 0v22z"/><path fill="#0a454c" d="M244 234V166h60V234z"/><rect x="254" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="254" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="254" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="270" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="270" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="270" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="286" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="286" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="286" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#3d7a5b" d="M266 234v-22a8 8 0 0 1 16 0v22z"/><path fill="#0e5a63" d="M306 234V150h60V234z"/><rect x="316" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="316" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="316" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="332" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="332" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="332" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="348" y="166" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="348" y="184" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="348" y="202" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#2f5f8a" d="M328 234v-22a8 8 0 0 1 16 0v22z"/><path fill="#0a454c" d="M368 234V158h60V234z"/><rect x="378" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="378" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="378" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="394" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="394" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="394" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="410" y="174" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="410" y="192" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="410" y="210" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#f2a93b" d="M390 234v-22a8 8 0 0 1 16 0v22z"/><path fill="#0e5a63" d="M430 234V166h60V234z"/><rect x="440" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="440" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="440" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="456" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="456" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="456" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="472" y="182" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="472" y="200" width="8" height="11" fill="#cfe3e1" opacity=".6"/><rect x="472" y="218" width="8" height="11" fill="#cfe3e1" opacity=".6"/><path fill="#8a3b6b" d="M452 234v-22a8 8 0 0 1 16 0v22z"/><rect x="110" y="234" width="392" height="6" fill="#08343a"/><path d="M150 268Q300 196 450 268" fill="none" stroke="#fff" stroke-width="7"/><path d="M150 268Q300 196 450 268" fill="none" stroke="#08343a" stroke-width="3"/><path d="M150 260Q300 186 450 260" fill="none" stroke="#08343a" stroke-width="2"/><circle cx="190" cy="249" r="3" fill="#f2a93b"/><circle cx="220" cy="239" r="3" fill="#f2a93b"/><circle cx="250" cy="232" r="3" fill="#f2a93b"/><circle cx="280" cy="228" r="3" fill="#f2a93b"/><circle cx="310" cy="228" r="3" fill="#f2a93b"/><circle cx="340" cy="230" r="3" fill="#f2a93b"/><circle cx="370" cy="236" r="3" fill="#f2a93b"/><circle cx="400" cy="245" r="3" fill="#f2a93b"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-ie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe0d6"/>
+      <stop offset="1" stop-color="#f2f5ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-ie)"/>
+  <!-- Soft coastal clouds -->
+  <path d="M74 86h96a12 12 0 0 0 0-24h-22a18 18 0 0 0-34-4 14 14 0 0 0-22 6H74a12 12 0 0 0 0 22z" fill="#ffffff" opacity="0.68"/>
+  <path d="M412 104h88a10 10 0 0 0 0-20h-18a14 14 0 0 0-26-4 11 11 0 0 0-20 4h-24a10 10 0 0 0 0 20z" fill="#ffffff" opacity="0.6"/>
+  <!-- Rolling emerald hills behind Dublin -->
+  <path fill="#90b398" d="M0 220c96-62 194-68 296-18 98-52 212-50 304-8v74H0z"/>
+  <path fill="#5d8769" d="M0 238c84-34 176-28 268 8 106-38 228-40 332 0v22H0z"/>
+  <!-- Georgian Dublin rowhouses with coloured doors -->
+  <g>
+    <rect x="64" y="156" width="66" height="84" fill="#d4c7b4"/>
+    <rect x="130" y="146" width="66" height="94" fill="#c79e89"/>
+    <rect x="196" y="160" width="66" height="80" fill="#dfd5c3"/>
+    <rect x="262" y="148" width="66" height="92" fill="#9fb0ad"/>
+    <rect x="328" y="154" width="66" height="86" fill="#d8be9e"/>
+    <rect x="394" y="144" width="66" height="96" fill="#c9b8aa"/>
+    <rect x="460" y="158" width="66" height="82" fill="#d6cbb8"/>
+  </g>
+  <!-- Slate roof strip -->
+  <path fill="#314543" d="M64 156v-6h66v6zm66-10v-6h66v6zm66 14v-6h66v6zm66-12v-6h66v6zm66 6v-6h66v6zm66-10v-6h66v6zm66 14v-6h66v6z"/>
+  <!-- Georgian sash windows -->
+  <g fill="#f8f6f0" opacity="0.82">
+    <rect x="76" y="168" width="10" height="16"/><rect x="94" y="168" width="10" height="16"/><rect x="112" y="168" width="10" height="16"/>
+    <rect x="142" y="160" width="10" height="16"/><rect x="160" y="160" width="10" height="16"/><rect x="178" y="160" width="10" height="16"/>
+    <rect x="208" y="172" width="10" height="16"/><rect x="226" y="172" width="10" height="16"/><rect x="244" y="172" width="10" height="16"/>
+    <rect x="274" y="162" width="10" height="16"/><rect x="292" y="162" width="10" height="16"/><rect x="310" y="162" width="10" height="16"/>
+    <rect x="340" y="168" width="10" height="16"/><rect x="358" y="168" width="10" height="16"/><rect x="376" y="168" width="10" height="16"/>
+    <rect x="406" y="158" width="10" height="16"/><rect x="424" y="158" width="10" height="16"/><rect x="442" y="158" width="10" height="16"/>
+    <rect x="472" y="170" width="10" height="16"/><rect x="490" y="170" width="10" height="16"/><rect x="508" y="170" width="10" height="16"/>
+    <!-- Lower row windows -->
+    <rect x="76" y="196" width="10" height="15"/><rect x="112" y="196" width="10" height="15"/>
+    <rect x="142" y="188" width="10" height="15"/><rect x="178" y="188" width="10" height="15"/>
+    <rect x="208" y="198" width="10" height="15"/><rect x="244" y="198" width="10" height="15"/>
+    <rect x="274" y="190" width="10" height="15"/><rect x="310" y="190" width="10" height="15"/>
+    <rect x="340" y="194" width="10" height="15"/><rect x="376" y="194" width="10" height="15"/>
+    <rect x="406" y="186" width="10" height="15"/><rect x="442" y="186" width="10" height="15"/>
+    <rect x="472" y="196" width="10" height="15"/><rect x="508" y="196" width="10" height="15"/>
+  </g>
+  <!-- Iconic colourful Dublin Georgian doors -->
+  <path d="M89 240v-24a8 8 0 0 1 16 0v24z" fill="#efa430"/>
+  <path d="M155 240v-24a8 8 0 0 1 16 0v24z" fill="#b34d39"/>
+  <path d="M221 240v-24a8 8 0 0 1 16 0v24z" fill="#3a6e4c"/>
+  <path d="M287 240v-24a8 8 0 0 1 16 0v24z" fill="#0c5861"/>
+  <path d="M353 240v-24a8 8 0 0 1 16 0v24z" fill="#7c3e5e"/>
+  <path d="M419 240v-24a8 8 0 0 1 16 0v24z" fill="#2f5678"/>
+  <path d="M485 240v-24a8 8 0 0 1 16 0v24z" fill="#c78332"/>
+  <!-- Liffey stone quay wall -->
+  <rect x="0" y="240" width="600" height="24" fill="#63706a"/>
+  <!-- River Liffey water -->
+  <rect y="264" width="600" height="70" fill="#0c5861"/>
+  <!-- Ha'penny Bridge white cast-iron arch -->
+  <path d="M148 264Q300 184 452 264" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <path d="M148 254Q300 172 452 254" fill="none" stroke="#2d4745" stroke-width="2.2"/>
+  <path d="M148 264Q300 184 452 264" fill="none" stroke="#062e34" stroke-width="2.5"/>
+  <!-- Stone abutments anchoring bridge ends -->
+  <rect x="136" y="246" width="22" height="22" fill="#46524d"/>
+  <rect x="442" y="246" width="22" height="22" fill="#46524d"/>
+  <!-- Bridge railings -->
+  <g fill="#efa430">
+    <circle cx="212" cy="233" r="3"/><circle cx="246" cy="221" r="3"/><circle cx="282" cy="214" r="3"/>
+    <circle cx="318" cy="214" r="3"/><circle cx="354" cy="221" r="3"/><circle cx="388" cy="233" r="3"/>
+  </g>
+</svg>

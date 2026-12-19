@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcf6ef"/><stop offset="1" stop-color="#e7eff0"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="130" cy="100" r="46" fill="#fbe3b8"/><circle cx="130" cy="100" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V191h28V268zM30 268V215h24V268zM58 268V212h26V268zM89 268V189h22V268zM115 268V225h45V268zM165 268V174h26V268zM193 268V178h23V268zM221 268V216h44V268zM271 268V205h25V268zM296 268V178h37V268zM337 268V193h24V268zM364 268V188h33V268zM399 268V215h39V268zM443 268V225h42V268zM487 268V211h36V268zM525 268V211h40V268zM569 268V173h34V268z"/><path fill="#a8cbc6" d="M0 268V248h20V268zM20 268V239h21V268zM46 268V237h35V268zM85 268V249h34V268zM122 268V236h39V268zM162 268V216h35V268zM201 268V221h34V268zM235 268V240h26V268zM264 268V244h29V268zM296 268V243h35V268zM332 268V208h24V268zM358 268V215h32V268zM393 268V229h40V268zM437 268V214h30V268zM470 268V250h19V268zM493 268V241h24V268zM517 268V250h29V268zM551 268V249h30V268zM581 268V218h25V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><path fill="#0a454c" d="M90 268v-30h80v30zM430 268v-40h90v40z"/><rect x="98" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="108" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="118" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="128" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="138" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="148" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="158" y="246" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="440" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="440" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="450" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="450" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="460" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="460" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="470" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="470" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="480" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="480" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="490" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="490" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="500" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="500" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="510" y="236" width="4" height="7" fill="#cfe3e1" opacity=".5"/><rect x="510" y="248" width="4" height="7" fill="#cfe3e1" opacity=".5"/><path fill="#0e5a63" d="M234 268Q276 200 290 120h20Q324 200 366 268h-30q-12-42-36-42t-36 42z"/><path fill="#08343a" d="M246 214h108v-10H246zM278 154h44v-8h-44z"/><path fill="#0e5a63" d="M291 146 296 64h8l5 82z"/><path fill="#08343a" d="M294 64h12v-6h-12z"/><path fill="#f2a93b" d="M299 58V30h2v28z"/><path d="M262 204l26-50m24 0 26 50M296 146l-6-48m14 0-6 48" stroke="#cfe3e1" stroke-width="1.4" opacity=".5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-fr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2d6c4"/>
+      <stop offset="0.58" stop-color="#f7e8dc"/>
+      <stop offset="1" stop-color="#efe9e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-fr)"/>
+  <!-- Haussmann Parisian mansard silhouettes -->
+  <path fill="#d4bfb2" d="M0 264v-54h60v-8h14v8h28v54zm102 0v-62h54v-6h18v6h16v62zm160 0v-48h52v48zm168 0v-58h70v-8h16v8h84v58z"/>
+  <!-- Seine riverbank -->
+  <rect y="264" width="600" height="70" fill="#89a2ad"/>
+  <path d="M0 264h600" stroke="#3c4c59" stroke-width="2" opacity="0.38"/>
+  <path d="M46 286h82M248 302h94M456 284h88" stroke="#f7e8dc" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+  <!-- Arc de Triomphe (Right-center) -->
+  <path fill="#dfd3c3" stroke="#5d534b" stroke-width="1.8" d="M376 264v-78h118v78h-34v-44a25 25 0 0 0-50 0v44z"/>
+  <rect x="372" y="180" width="126" height="9" fill="#5d534b"/>
+  <rect x="380" y="168" width="110" height="12" fill="#d0c2af" stroke="#5d534b" stroke-width="1.4"/>
+  <rect x="392" y="218" width="14" height="6" fill="#5d534b" opacity="0.65"/>
+  <rect x="464" y="218" width="14" height="6" fill="#5d534b" opacity="0.65"/>
+  <!-- Eiffel Tower (Left-center hero) -->
+  <path fill="#0c5861" d="M126 264Q180 194 198 110h24Q240 194 294 264h-36q-16-48-48-48t-48 48z"/>
+  <rect x="148" y="206" width="124" height="11" fill="#062e34"/>
+  <rect x="184" y="142" width="52" height="9" fill="#062e34"/>
+  <path fill="#0c5861" d="M198 142l7-86h10l7 86z"/>
+  <rect x="202" y="50" width="16" height="7" fill="#062e34"/>
+  <rect x="209" y="18" width="2.5" height="32" fill="#efa430"/>
+  <!-- Open lattice cutouts -->
+  <path d="M168 196l28-45m28 0l28 45M205 142l-7-42m24 0l-7 42" stroke="#f7e8dc" stroke-width="2" opacity="0.6"/>
+  <path d="M148 256l24-38m76 0l24 38" stroke="#f7e8dc" stroke-width="2" opacity="0.45"/>
+</svg>

@@ -1,6 +1,6 @@
 # Pages expected to contain exactly one id="enquiry" form
 about.html
-alisha-budhani.html
+alisha.html
 ambedkar-overseas-vidya-nidhi-sc-st-telangana.html
 aps-certificate-germany-from-india.html
 australia-biometrics-hyderabad.html

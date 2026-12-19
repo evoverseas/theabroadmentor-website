@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7f0"/><stop offset="1" stop-color="#e3eff0"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="470" cy="96" r="46" fill="#fbe3b8"/><circle cx="470" cy="96" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V209h25V268zM28 268V202h43V268zM72 268V216h31V268zM106 268V221h25V268zM131 268V198h37V268zM170 268V173h24V268zM196 268V195h23V268zM221 268V188h41V268zM266 268V178h30V268zM297 268V180h45V268zM344 268V193h28V268zM374 268V219h34V268zM409 268V175h22V268zM436 268V213h26V268zM462 268V188h29V268zM491 268V198h26V268zM520 268V198h33V268zM556 268V223h30V268zM590 268V194h38V268z"/><path fill="#a8cbc6" d="M0 268V222h21V268zM22 268V250h30V268zM55 268V238h33V268zM93 268V220h25V268zM121 268V245h25V268zM148 268V221h34V268zM186 268V208h34V268zM223 268V214h35V268zM263 268V224h21V268zM289 268V226h37V268zM330 268V210h32V268zM367 268V214h20V268zM388 268V222h29V268zM420 268V249h24V268zM450 268V240h35V268zM485 268V246h31V268zM516 268V208h40V268zM561 268V214h33V268zM596 268V220h38V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><g transform="translate(300 268) scale(1.1) translate(-300 -268)"><path fill="#0a454c" d="M360 268V120h14v-14h8v-26h4v26h8v14h14V268z"/><path fill="#0a454c" d="M383 80h2V40h2v40h2z"/><rect x="366" y="132" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="143" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="154" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="165" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="176" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="187" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="198" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="209" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="220" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="231" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="242" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="366" y="253" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="132" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="143" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="154" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="165" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="176" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="187" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="198" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="209" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="220" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="231" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="242" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="375" y="253" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="132" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="143" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="154" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="165" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="176" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="187" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="198" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="209" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="220" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="231" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="242" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="384" y="253" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="132" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="143" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="154" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="165" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="176" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="187" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="198" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="209" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="220" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="231" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="242" width="3" height="5" fill="#cfe3e1" opacity=".7"/><rect x="393" y="253" width="3" height="5" fill="#cfe3e1" opacity=".7"/><path fill="#0e5a63" d="M218 268v-46h-6v-10h76v10h-6v46z"/><path fill="#08343a" d="M228 202l6-40h32l6 40z"/><path fill="#0e5a63" d="M236 162c-2-26 2-44 6-52 3-6 13-6 16 0 4 8 8 26 6 52z"/><circle cx="250" cy="100" r="9" fill="#0e5a63"/><path fill="#0e5a63" d="M241 94l-9-8 11 4zm4-5-3-11 6 10zm6-1 1-12 2 12zm5 2 6-10-3 11zm3 5 10-6-8 9z"/><path fill="#0e5a63" d="M257 112l10-40h6l-6 42z"/><path fill="#f2a93b" d="M266 72c-4-6 0-14 4-16 0 6 6 8 4 16z"/><path fill="#08343a" d="M238 128h-8l2 12h8z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-us" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9dde9"/>
+      <stop offset="1" stop-color="#edf3f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-us)"/>
+  <!-- Calm wispy cloud bands -->
+  <path d="M58 84h98a10 10 0 0 0 0-20h-22a14 14 0 0 0-26-4 12 12 0 0 0-20 4H58a10 10 0 0 0 0 20z" fill="#ffffff" opacity="0.65"/>
+  <path d="M402 68h118a8 8 0 0 0 0-16h-28a12 12 0 0 0-22-2 10 10 0 0 0-18 4h-50a8 8 0 0 0 0 14z" fill="#ffffff" opacity="0.58"/>
+  <!-- Far Manhattan silhouettes (cool blue-grey, low profile) -->
+  <path fill="#a3bece" d="M270 264V212h26v52zm30 0V190h20v74zm24 0V200h28v64zm32 0V164h16l10-30 10 30h16v100zm56 0V194h28v70zm32 0V178h22v86zm26 0V206h34v58zm38 0V198h26v66zm30 0V220h42v44z"/>
+  <!-- Brooklyn Bridge suspension span -->
+  <path d="M0 246h600" stroke="#456578" stroke-width="4" opacity="0.8"/>
+  <path d="M368 264V162h10v102zm18 0V162h10v102z" fill="#456578"/>
+  <rect x="366" y="160" width="32" height="6" fill="#456578"/>
+  <path d="M376 196a8 12 0 0 1 12 0v26h-12z" fill="#c9dde9" opacity="0.7"/>
+  <path d="M268 246Q326 218 370 164Q432 230 520 246" fill="none" stroke="#456578" stroke-width="2.2" opacity="0.8"/>
+  <path d="M394 164Q465 224 600 244" fill="none" stroke="#456578" stroke-width="2" opacity="0.7"/>
+  <!-- Suspension vertical cables -->
+  <path d="M300 246v-19m16 19v-27m16 27v-37m16 37v-50m62 50v-54m20 54v-36m20 54v-24m20 54v-15" stroke="#456578" stroke-width="1.2" opacity="0.6"/>
+  <!-- Empire State Building accent -->
+  <path fill="#084148" d="M484 264V146h10v-18h8v-20h6v-36h2v36h6v20h8v18h10v118z"/>
+  <g fill="#d7e7eb" opacity="0.55">
+    <rect x="492" y="158" width="3" height="6"/><rect x="502" y="158" width="3" height="6"/><rect x="512" y="158" width="3" height="6"/><rect x="522" y="158" width="3" height="6"/>
+    <rect x="492" y="172" width="3" height="6"/><rect x="502" y="172" width="3" height="6"/><rect x="512" y="172" width="3" height="6"/><rect x="522" y="172" width="3" height="6"/>
+    <rect x="492" y="186" width="3" height="6"/><rect x="502" y="186" width="3" height="6"/><rect x="512" y="186" width="3" height="6"/><rect x="522" y="186" width="3" height="6"/>
+    <rect x="492" y="200" width="3" height="6"/><rect x="502" y="200" width="3" height="6"/><rect x="512" y="200" width="3" height="6"/><rect x="522" y="200" width="3" height="6"/>
+    <rect x="492" y="214" width="3" height="6"/><rect x="502" y="214" width="3" height="6"/><rect x="512" y="214" width="3" height="6"/><rect x="522" y="214" width="3" height="6"/>
+  </g>
+  <!-- Liberty Island base & Statue of Liberty (Hero left-center) -->
+  <path fill="#7c9cad" d="M68 264c12-12 36-16 144-16 20 0 38 4 50 16z"/>
+  <path fill="#5d7f91" d="M118 264v-44h-8v-10h102v10h-8v44z"/>
+  <rect x="128" y="196" width="66" height="14" fill="#084148"/>
+  <path fill="#0c5861" d="M138 196l7-48h32l7 48z"/>
+  <path fill="#084148" d="M148 148c-2-26 3-44 8-54 4-6 12-6 16 0 4 10 8 28 6 54z"/>
+  <!-- Crown & head -->
+  <circle cx="163" cy="86" r="10" fill="#0c5861"/>
+  <path fill="#0c5861" d="M153 81l-12-9 14 4zm4-6l-4-14 8 12zm6-1l2-15 3 15zm6 2l8-13-4 15zm4 5l13-7-10 10z"/>
+  <!-- Raised arm & golden torch -->
+  <path fill="#0c5861" d="M170 106l12-46h7l-7 48z"/>
+  <rect x="180" y="54" width="10" height="7" rx="1" fill="#084148"/>
+  <path fill="#efa430" d="M185 30c-6 8-7 16-1 24h3c6-8 4-16-2-24z"/>
+  <!-- Tablet arm -->
+  <path fill="#084148" d="M149 114l-11 2 3 18 11-2z"/>
+  <!-- Atlantic harbour water -->
+  <rect y="264" width="600" height="70" fill="#0c5861"/>
+  <path d="M40 282h72M240 296h88M420 284h64M130 310h54M350 314h96" stroke="#c9dde9" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+</svg>

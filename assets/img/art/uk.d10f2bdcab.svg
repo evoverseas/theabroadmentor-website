@@ -1,1 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9f6f1"/><stop offset="1" stop-color="#e6eef0"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="140" cy="92" r="46" fill="#fbe3b8"/><circle cx="140" cy="92" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V223h32V268zM32 268V204h29V268zM63 268V180h23V268zM89 268V187h46V268zM140 268V209h25V268zM165 268V202h35V268zM205 268V220h30V268zM238 268V224h28V268zM270 268V216h36V268zM307 268V207h27V268zM336 268V187h41V268zM378 268V181h28V268zM408 268V181h30V268zM438 268V198h32V268zM472 268V183h43V268zM515 268V210h34V268zM551 268V197h41V268zM597 268V191h39V268z"/><path fill="#a8cbc6" d="M0 268V247h32V268zM35 268V218h32V268zM73 268V218h40V268zM117 268V242h30V268zM151 268V249h21V268zM176 268V219h19V268zM199 268V238h32V268zM233 268V222h39V268zM274 268V227h29V268zM309 268V219h29V268zM340 268V219h25V268zM367 268V228h32V268zM400 268V216h24V268zM427 268V233h30V268zM460 268V229h26V268zM489 268V246h31V268zM520 268V211h39V268zM560 268V241h19V268zM585 268V242h27V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><circle cx="420" cy="190" r="70" fill="none" stroke="#0a454c" stroke-width="4"/><circle cx="420" cy="190" r="6" fill="#0a454c"/><path d="M420 190l70.0 0.0" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l64.7 26.8" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l49.5 49.5" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l26.8 64.7" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-0.0 70.0" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-26.8 64.7" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-49.5 49.5" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-64.7 26.8" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-70.0 -0.0" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-64.7 -26.8" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-49.5 -49.5" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l-26.8 -64.7" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l0.0 -70.0" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l26.8 -64.7" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l49.5 -49.5" stroke="#0a454c" stroke-width="1.5"/><path d="M420 190l64.7 -26.8" stroke="#0a454c" stroke-width="1.5"/><circle cx="490.0" cy="190.0" r="5" fill="#0e5a63"/><circle cx="480.6" cy="225.0" r="5" fill="#0e5a63"/><circle cx="455.0" cy="250.6" r="5" fill="#0e5a63"/><circle cx="420.0" cy="260.0" r="5" fill="#0e5a63"/><circle cx="385.0" cy="250.6" r="5" fill="#0e5a63"/><circle cx="359.4" cy="225.0" r="5" fill="#0e5a63"/><circle cx="350.0" cy="190.0" r="5" fill="#0e5a63"/><circle cx="359.4" cy="155.0" r="5" fill="#0e5a63"/><circle cx="385.0" cy="129.4" r="5" fill="#0e5a63"/><circle cx="420.0" cy="120.0" r="5" fill="#0e5a63"/><circle cx="455.0" cy="129.4" r="5" fill="#0e5a63"/><circle cx="480.6" cy="155.0" r="5" fill="#0e5a63"/><path fill="#0a454c" d="M412 268l8-74 8 74z"/><path fill="#0e5a63" d="M232 268V118h40V268z"/><path fill="#08343a" d="M228 118h48v-10h-48z"/><path fill="#0e5a63" d="M232 108V76h40v32z"/><circle cx="252" cy="92" r="13" fill="#fdf3df" stroke="#08343a" stroke-width="3"/><path d="M252 92v-8m0 8 6 3" stroke="#08343a" stroke-width="2.4" stroke-linecap="round"/><path fill="#08343a" d="M230 76l22-46 22 46z"/><path fill="#f2a93b" d="M251 30h2V12h-2z"/><rect x="240" y="132" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="145" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="158" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="171" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="184" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="197" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="210" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="223" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="236" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="240" y="249" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="132" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="145" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="158" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="171" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="184" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="197" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="210" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="223" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="236" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="249" y="249" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="132" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="145" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="158" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="171" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="184" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="197" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="210" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="223" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="236" width="4" height="7" fill="#cfe3e1" opacity=".55"/><rect x="258" y="249" width="4" height="7" fill="#cfe3e1" opacity=".55"/><path fill="#0a454c" d="M120 268v-40h112v40zM272 268v-36h70v36z"/><rect x="130" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="130" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="140" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="140" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="150" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="150" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="160" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="160" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="170" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="170" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="180" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="180" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="190" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="190" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="200" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="200" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="210" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="210" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="220" y="236" width="4" height="7" fill="#cfe3e1" opacity=".45"/><rect x="220" y="250" width="4" height="7" fill="#cfe3e1" opacity=".45"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-uk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dad6ce"/>
+      <stop offset="1" stop-color="#f2efe9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-uk)"/>
+  <!-- Soft overcast layered cloud bank -->
+  <path d="M0 112c38-18 82-12 114 4 32-22 86-18 118 2 24-10 56-6 78 6v48H0z" fill="#ffffff" opacity="0.42"/>
+  <path d="M292 98c44-20 98-14 134 6 38-26 98-20 142 0 12 6 22 12 32 18v50H292z" fill="#ffffff" opacity="0.34"/>
+  <!-- Distant low haze buildings -->
+  <path fill="#c2beb6" d="M0 264v-46h42v46zm48 0v-62h38v62zm382 0v-50h44v50zm50 0v-66h52v66zm58 0v-44h62v44z"/>
+  <!-- Palace of Westminster base -->
+  <path fill="#334850" d="M64 264v-46h120v46z"/>
+  <path fill="#27383f" d="M64 218h120v-6H64z"/>
+  <path fill="#334850" d="M84 212l4-16 4 16zm24 0l4-16 4 16zm24 0l4-16 4 16zm24 0l4-16 4 16z"/>
+  <!-- Elizabeth Tower (Big Ben) -->
+  <path fill="#0c5861" d="M180 264V112h48v152z"/>
+  <rect x="176" y="102" width="56" height="10" fill="#062e34"/>
+  <rect x="180" y="64" width="48" height="38" fill="#0c5861"/>
+  <circle cx="204" cy="83" r="14" fill="#f8f4ec" stroke="#062e34" stroke-width="3"/>
+  <path d="M204 83V74m0 9l7 4" stroke="#062e34" stroke-width="2.4" stroke-linecap="round"/>
+  <path fill="#062e34" d="M178 64l26-48 26 48z"/>
+  <rect x="202" y="8" width="4" height="14" fill="#efa430"/>
+  <!-- Tall gothic windows -->
+  <g fill="#d9d5cc" opacity="0.55">
+    <rect x="188" y="128" width="5" height="118" rx="2"/><rect x="197" y="128" width="5" height="118" rx="2"/>
+    <rect x="206" y="128" width="5" height="118" rx="2"/><rect x="215" y="128" width="5" height="118" rx="2"/>
+    <rect x="76" y="226" width="5" height="24"/><rect x="92" y="226" width="5" height="24"/><rect x="108" y="226" width="5" height="24"/>
+    <rect x="124" y="226" width="5" height="24"/><rect x="140" y="226" width="5" height="24"/><rect x="156" y="226" width="5" height="24"/>
+  </g>
+  <!-- Tower Bridge (Right-center hero) -->
+  <!-- Suspension outer chains -->
+  <path d="M262 240Q308 214 344 150" fill="none" stroke="#607177" stroke-width="2.8"/>
+  <path d="M510 150Q546 214 592 240" fill="none" stroke="#607177" stroke-width="2.8"/>
+  <!-- High walkways -->
+  <rect x="358" y="148" width="138" height="9" fill="#506268"/>
+  <rect x="358" y="160" width="138" height="5" fill="#7c8f95"/>
+  <!-- Road deck -->
+  <rect x="252" y="238" width="348" height="9" fill="#2c3e45"/>
+  <!-- Twin Gothic Towers (warm limestone accent!) -->
+  <path fill="#a38262" d="M332 264V136h36v128zM486 264V136h36v128z"/>
+  <path fill="#7a5f46" d="M328 136h44v8h-44zm154 0h44v8h-44z"/>
+  <path fill="#334850" d="M330 136l20-34 20 34zm154 0l20-34 20 34z"/>
+  <path fill="#334850" d="M328 136v-12h4v12zm40 0v-12h4v12zm114 0v-12h4v12zm40 0v-12h4v12z"/>
+  <!-- Bridge arch cutout windows -->
+  <rect x="344" y="176" width="12" height="18" rx="6" fill="#ebe7e0"/>
+  <rect x="344" y="206" width="12" height="24" rx="6" fill="#ebe7e0"/>
+  <rect x="498" y="176" width="12" height="18" rx="6" fill="#ebe7e0"/>
+  <rect x="498" y="206" width="12" height="24" rx="6" fill="#ebe7e0"/>
+  <!-- Classic subtle red London bus crossing bridge! -->
+  <rect x="404" y="220" width="42" height="18" rx="3" fill="#b34438"/>
+  <rect x="410" y="224" width="6" height="5" fill="#f2efe9" opacity="0.8"/>
+  <rect x="419" y="224" width="6" height="5" fill="#f2efe9" opacity="0.8"/>
+  <rect x="428" y="224" width="6" height="5" fill="#f2efe9" opacity="0.8"/>
+  <rect x="437" y="224" width="6" height="5" fill="#f2efe9" opacity="0.8"/>
+  <!-- River Thames -->
+  <rect y="264" width="600" height="70" fill="#6f878f"/>
+  <path d="M0 264h600" stroke="#334850" stroke-width="2" opacity="0.45"/>
+  <path d="M52 284h96M310 294h110M184 312h74M466 308h82" stroke="#ebe7e0" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -107,7 +107,14 @@ var parts = [];
 sel.split(",").forEach(function (q) {
 try {
 var el = d.querySelector(q.trim());
-if (el && el.textContent.trim()) parts.push(el.textContent.replace(/\s+/g, " ").trim().slice(0, 140));
+if (el) {
+  var c = el.cloneNode(true);
+  [].forEach.call(c.querySelectorAll("br,p,div,li,h1,h2,h3,h4,h5,h6,tr"), function (n) {
+    if (n.parentNode) n.parentNode.insertBefore(d.createTextNode(" "), n.nextSibling);
+  });
+  var t = c.textContent.replace(/\s+/g, " ").trim();
+  if (t) parts.push(t.slice(0, 140));
+}
 } catch (eSel) {}
 });
 summary = parts.join(" | ");

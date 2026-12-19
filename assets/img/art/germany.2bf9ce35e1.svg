@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf6f0"/><stop offset="1" stop-color="#e4eeef"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="470" cy="90" r="46" fill="#fbe3b8"/><circle cx="470" cy="90" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V184h42V268zM42 268V190h29V268zM76 268V206h30V268zM106 268V183h28V268zM138 268V177h24V268zM163 268V174h25V268zM194 268V199h27V268zM223 268V192h27V268zM254 268V180h45V268zM305 268V192h36V268zM345 268V221h23V268zM368 268V190h30V268zM399 268V209h45V268zM447 268V213h43V268zM494 268V195h32V268zM527 268V187h34V268zM564 268V220h35V268zM599 268V220h27V268z"/><path fill="#a8cbc6" d="M0 268V234h35V268zM38 268V244h25V268zM67 268V249h30V268zM103 268V248h32V268zM138 268V217h23V268zM166 268V210h37V268zM205 268V240h36V268zM242 268V210h33V268zM277 268V227h19V268zM297 268V231h27V268zM326 268V236h27V268zM357 268V230h36V268zM393 268V230h36V268zM435 268V226h34V268zM472 268V209h24V268zM501 268V236h37V268zM544 268V218h34V268zM584 268V239h35V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><g transform="translate(300 268) scale(1.2) translate(-300 -268)"><path fill="#0a454c" d="M438 268l4-150h6l4 150z"/><circle cx="445" cy="112" r="15" fill="#0a454c"/><rect x="436" y="124" width="18" height="6" fill="#f2a93b"/><path fill="#0a454c" d="M444 98V40h2v58z"/><path fill="#0e5a63" d="M170 268v-8h240v8z"/><path fill="#0e5a63" d="M176 176h228v-18H176z"/><path fill="#08343a" d="M168 182h244v-6H168zM176 158l10-12h208l10 12z"/><rect x="180" y="182" width="12" height="78" fill="#0e5a63"/><rect x="216" y="182" width="12" height="78" fill="#0e5a63"/><rect x="252" y="182" width="12" height="78" fill="#0e5a63"/><rect x="316" y="182" width="12" height="78" fill="#0e5a63"/><rect x="352" y="182" width="12" height="78" fill="#0e5a63"/><rect x="388" y="182" width="12" height="78" fill="#0e5a63"/><rect x="282" y="182" width="16" height="78" fill="#0e5a63" opacity="0"/><path fill="#08343a" d="M272 146v-14h36v14z"/><path fill="#f2a93b" d="M276 132l6-16 6 4 4-12 6 6 6-2-4 20z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-de" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e2d5"/>
+      <stop offset="1" stop-color="#f7f4ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-de)"/>
+  <!-- Subtle horizontal horizon band echoing bauhaus calm -->
+  <rect y="182" width="600" height="10" fill="#d9d1c0" opacity="0.5"/>
+  <rect y="200" width="600" height="6" fill="#d9d1c0" opacity="0.35"/>
+  <!-- Distant Berlin TV Tower (Fernsehturm) on right -->
+  <path fill="#526466" d="M466 266l7-170h6l7 170z"/>
+  <circle cx="476" cy="108" r="22" fill="#0c5861"/>
+  <path d="M454 108h44" stroke="#efa430" stroke-width="3"/>
+  <ellipse cx="476" cy="108" rx="22" ry="7" fill="none" stroke="#dceceb" stroke-width="1.5" opacity="0.65"/>
+  <path fill="#526466" d="M475 86V32h2v54z"/>
+  <!-- Quiet geometric flanking buildings -->
+  <path fill="#c4bdb0" d="M0 266v-64h72v64zm528 0v-58h72v58z"/>
+  <!-- Brandenburg Gate (Prominent left-center architectural hero) -->
+  <!-- Base plinth -->
+  <rect x="64" y="256" width="332" height="12" fill="#2c3a3e"/>
+  <!-- Inner deep teal recess -->
+  <rect x="86" y="160" width="288" height="96" fill="#d5cfc2"/>
+  <!-- 6 bold Doric columns -->
+  <g fill="#0c5861">
+    <rect x="84" y="156" width="20" height="100"/>
+    <rect x="138" y="156" width="20" height="100"/>
+    <rect x="192" y="156" width="20" height="100"/>
+    <rect x="248" y="156" width="20" height="100"/>
+    <rect x="302" y="156" width="20" height="100"/>
+    <rect x="356" y="156" width="20" height="100"/>
+  </g>
+  <!-- Column shade accents -->
+  <g fill="#062e34" opacity="0.35">
+    <rect x="98" y="156" width="6" height="100"/>
+    <rect x="152" y="156" width="6" height="100"/>
+    <rect x="206" y="156" width="6" height="100"/>
+    <rect x="262" y="156" width="6" height="100"/>
+    <rect x="316" y="156" width="6" height="100"/>
+    <rect x="370" y="156" width="6" height="100"/>
+  </g>
+  <!-- Entablature & attic -->
+  <rect x="68" y="146" width="324" height="12" fill="#062e34"/>
+  <rect x="78" y="124" width="304" height="22" fill="#0c5861"/>
+  <rect x="72" y="118" width="316" height="7" fill="#062e34"/>
+  <!-- Pedestal & Quadriga silhouette (subtle warm gold!) -->
+  <rect x="196" y="102" width="68" height="16" fill="#084148"/>
+  <path fill="#efa430" d="M204 102l4-18 6 4 6-14 6 10 6-16 6 14 8-6 6 26z"/>
+  <circle cx="230" cy="68" r="4" fill="#efa430"/>
+  <!-- Pariser Platz stone ground with crisp subtle flag-nod stripe? Keep it super quiet stone! -->
+  <rect y="266" width="600" height="68" fill="#cfc8b9"/>
+  <path d="M0 266h600" stroke="#2c3a3e" stroke-width="2" opacity="0.4"/>
+  <path d="M124 268l-28 66M336 268l28 66M230 268v66" stroke="#b5ad9c" stroke-width="1.5" opacity="0.6"/>
+</svg>

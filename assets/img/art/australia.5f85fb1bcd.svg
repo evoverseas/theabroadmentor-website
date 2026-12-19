@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf6ea"/><stop offset="1" stop-color="#e2eff0"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="130" cy="96" r="46" fill="#fbe3b8"/><circle cx="130" cy="96" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V209h30V268zM35 268V190h28V268zM67 268V186h38V268zM108 268V182h44V268zM156 268V215h38V268zM199 268V203h46V268zM249 268V205h24V268zM279 268V183h27V268zM309 268V200h29V268zM343 268V211h34V268zM378 268V214h24V268zM408 268V208h23V268zM431 268V193h25V268zM457 268V213h31V268zM492 268V214h24V268zM518 268V178h31V268zM550 268V194h28V268zM584 268V178h29V268z"/><path fill="#a8cbc6" d="M0 268V209h37V268zM43 268V240h25V268zM74 268V219h23V268zM97 268V211h18V268zM120 268V212h38V268zM163 268V236h30V268zM194 268V240h28V268zM224 268V227h30V268zM259 268V229h31V268zM294 268V209h34V268zM332 268V248h19V268zM356 268V222h24V268zM382 268V249h35V268zM421 268V250h33V268zM459 268V243h25V268zM489 268V239h22V268zM516 268V231h35V268zM555 268V213h32V268zM593 268V238h20V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><path d="M60 290h70" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M210 304h50" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M330 286h90" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M470 300h60" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M120 318h40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M400 320h55" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><g transform="translate(300 268) scale(1.2) translate(-300 -268)"><path d="M300 262Q420 150 560 262" fill="none" stroke="#0a454c" stroke-width="7"/><path d="M318 228h232" stroke="#0a454c" stroke-width="5"/><path d="M361.2 228V220.0" stroke="#0a454c" stroke-width="1.6"/><path d="M373.8 228V215.0" stroke="#0a454c" stroke-width="1.6"/><path d="M386.5 228V211.0" stroke="#0a454c" stroke-width="1.6"/><path d="M399.2 228V208.2" stroke="#0a454c" stroke-width="1.6"/><path d="M412.1 228V206.6" stroke="#0a454c" stroke-width="1.6"/><path d="M425.0 228V206.0" stroke="#0a454c" stroke-width="1.6"/><path d="M438.1 228V206.6" stroke="#0a454c" stroke-width="1.6"/><path d="M451.2 228V208.2" stroke="#0a454c" stroke-width="1.6"/><path d="M464.5 228V211.0" stroke="#0a454c" stroke-width="1.6"/><path d="M477.8 228V215.0" stroke="#0a454c" stroke-width="1.6"/><path d="M491.2 228V220.0" stroke="#0a454c" stroke-width="1.6"/><path fill="#0a454c" d="M300 268v-44h14v44zM546 268v-44h14v44z"/><path fill="#08343a" d="M120 268v-14h250v14z"/><path fill="#f7f4ee" stroke="#0e5a63" stroke-width="3" stroke-linejoin="round" d="M140 254Q150 186 214 168Q196 212 206 254z"/><path fill="#fff" stroke="#0e5a63" stroke-width="3" stroke-linejoin="round" d="M190 254Q204 162 284 142Q258 200 270 254z"/><path fill="#f7f4ee" stroke="#0e5a63" stroke-width="3" stroke-linejoin="round" d="M250 254Q268 186 336 176Q314 214 322 254z"/><path d="M206 254l4-40M270 254l6-60M322 254l4-34" stroke="#0e5a63" stroke-width="1.6" opacity=".55"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-au" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec5d1"/>
+      <stop offset="0.6" stop-color="#d2eaed"/>
+      <stop offset="1" stop-color="#f5ecd8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-au)"/>
+  <!-- Single crisp warm sun (no double beige circle!) -->
+  <circle cx="496" cy="84" r="32" fill="#efa430"/>
+  <!-- Distant coastal headland -->
+  <path fill="#95bcc2" d="M0 250c80-16 140-6 210 2v12H0zm430 4c54-18 112-16 170-2v12H430z"/>
+  <!-- Sydney Harbour Bridge (steel arch across right-center) -->
+  <path d="M262 254Q418 116 574 254" fill="none" stroke="#062e34" stroke-width="8"/>
+  <path d="M286 226Q418 144 550 226" fill="none" stroke="#062e34" stroke-width="3.5"/>
+  <rect x="248" y="218" width="336" height="6" fill="#062e34"/>
+  <!-- Bridge hangers -->
+  <path d="M320 218v-14m22 14v-24m22 24v-32m22 32v-36m22 36v-38m22 38v-38m22 38v-36m22 36v-32m22 32v-24m22 24v-14" stroke="#062e34" stroke-width="1.6"/>
+  <!-- Granite pylons -->
+  <path fill="#084148" d="M250 258v-68h22v68zm316 0v-68h22v68z"/>
+  <!-- Bennelong Point base -->
+  <path fill="#084148" d="M34 260v-18h302l16 18z"/>
+  <!-- Sydney Opera House sculptural shells (crisp foreground hero) -->
+  <path fill="#ede7da" stroke="#0c5861" stroke-width="2.5" stroke-linejoin="round" d="M56 244Q72 152 148 124Q126 188 138 244z"/>
+  <path fill="#ffffff" stroke="#0c5861" stroke-width="2.5" stroke-linejoin="round" d="M114 244Q138 114 238 88Q204 172 222 244z"/>
+  <path fill="#f5f0e6" stroke="#0c5861" stroke-width="2.5" stroke-linejoin="round" d="M188 244Q216 146 300 132Q272 192 284 244z"/>
+  <path fill="#e3dccb" stroke="#0c5861" stroke-width="2" stroke-linejoin="round" d="M258 244Q276 196 326 192Q308 220 314 244z"/>
+  <!-- Subtle rib shadow lines on Opera House -->
+  <path d="M138 244l6-64M222 244l10-96M284 244l8-56" stroke="#0c5861" stroke-width="1.5" opacity="0.45"/>
+  <!-- Sparkling Sydney Harbour water -->
+  <rect y="258" width="600" height="76" fill="#1b6a75"/>
+  <path d="M40 278h88M212 292h72M368 276h104M128 310h66M448 308h82" stroke="#d2eaed" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>
+</svg>

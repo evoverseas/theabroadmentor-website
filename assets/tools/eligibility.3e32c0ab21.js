@@ -46,7 +46,8 @@
     if (eng === "without" && WITHOUT[ctry]) list.unshift(WITHOUT[ctry]);
     var seen = Object.create(null), items = [];
     list.forEach(function (s) { if (/^[a-z0-9-]+$/.test(s) && !seen[s]) { seen[s] = 1; items.push(s); } });
-    var html = "<h3>Start with these guides</h3><ul class=\"ab-check\">";
+    var sumText = label(f.edu) + "; " + label(f.country) + "; " + label(f.budget) + "; " + label(f.english);
+    var html = "<h3>Start with these guides</h3><p data-o=\"sum\">" + escHtml(sumText) + "</p><ul class=\"ab-check\">";
     items.forEach(function (s) {
       var title = Object.prototype.hasOwnProperty.call(T, s) ? T[s] : s.replace(/-/g, " ");
       html += "<li><a href=\"" + base + s + ".html\">" + escHtml(title) + "</a></li>";

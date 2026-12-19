@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf3e4"/><stop offset="1" stop-color="#f3e8d6"/></linearGradient></defs><rect width="600" height="334" fill="url(#s)"/><circle cx="140" cy="98" r="46" fill="#fbe3b8"/><circle cx="140" cy="98" r="30" fill="#f7cf86"/><path fill="#d3e6e3" d="M0 268V217h40V268zM46 268V217h27V268zM75 268V206h37V268zM117 268V179h36V268zM155 268V189h39V268zM200 268V177h26V268zM226 268V176h40V268zM271 268V211h30V268zM307 268V205h44V268zM352 268V214h27V268zM385 268V196h32V268zM422 268V224h25V268zM449 268V215h27V268zM482 268V203h40V268zM525 268V227h28V268zM555 268V204h28V268zM584 268V196h44V268z"/><path fill="#a8cbc6" d="M0 268V225h34V268zM36 268V219h34V268zM70 268V209h40V268zM111 268V223h35V268zM152 268V225h19V268zM172 268V235h33V268zM205 268V219h37V268zM243 268V231h25V268zM274 268V227h35V268zM309 268V218h27V268zM336 268V235h40V268zM379 268V211h21V268zM406 268V248h20V268zM430 268V228h18V268zM448 268V217h32V268zM480 268V234h21V268zM506 268V230h27V268zM536 268V250h22V268zM558 268V216h32V268zM595 268V212h25V268z"/><rect y="268" width="600" height="66" fill="#dcebe8"/><path d="M0 268h600" stroke="#0e5a63" stroke-width="2" opacity=".35"/><path d="M60 290h70" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M210 304h50" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M330 286h90" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M470 300h60" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M120 318h40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M400 320h55" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path fill="#0e5a63" d="M268 268V180h8v-40h6V96h5V50h3V16h2v34h3v46h5v44h6v40h8v88z"/><path d="M282 140v128M290 96v172M298 140v128" stroke="#cfe3e1" stroke-width="1.2" opacity=".5"/><path fill="#08343a" d="M262 268v-36h12v36zM304 268v-36h12v36z"/><path fill="#0a454c" d="M420 268V150q50 30 62 118z"/><path fill="#f7f4ee" stroke="#0a454c" stroke-width="3" d="M426 264V160q44 30 50 104z"/><path d="M426 190q22 10 34 30M426 220q18 8 30 26" stroke="#0a454c" stroke-width="1.6" fill="none"/><path fill="#f2a93b" d="M418 150h-4v-22h4z"/><path fill="#0a454c" d="M150 268v-60h30v60zM190 268v-84h24v84zM336 268v-70h26v70zM366 268v-46h30v46z"/><rect x="156" y="216" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="156" y="228" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="156" y="240" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="156" y="252" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="168" y="216" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="168" y="228" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="168" y="240" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="168" y="252" width="4" height="6" fill="#f2a93b" opacity=".8"/><rect x="196" y="192" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="196" y="204" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="196" y="216" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="196" y="228" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="196" y="240" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="196" y="252" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="192" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="204" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="216" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="228" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="240" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="206" y="252" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="342" y="206" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="342" y="218" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="342" y="230" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="342" y="242" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="342" y="254" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="352" y="206" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="352" y="218" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="352" y="230" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="352" y="242" width="3" height="6" fill="#cfe3e1" opacity=".55"/><rect x="352" y="254" width="3" height="6" fill="#cfe3e1" opacity=".55"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" width="600" height="334">
+  <defs>
+    <linearGradient id="sky-ae" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c48d"/>
+      <stop offset="0.58" stop-color="#f7dfc0"/>
+      <stop offset="1" stop-color="#faeedb"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="334" fill="url(#sky-ae)"/>
+  <!-- Warm desert horizon sun (low arc, distinct from Australia/others) -->
+  <circle cx="96" cy="242" r="56" fill="#fbe8c2" opacity="0.7"/>
+  <!-- Sweeping desert dunes in background -->
+  <path fill="#deb583" d="M0 238c112-40 202-18 296 14 106-36 212-30 304 4v14H0z"/>
+  <path fill="#cca06e" d="M0 256c88-22 192-12 288 8 104-22 214-20 312 0v6H0z"/>
+  <!-- Burj Al Arab iconic billowing sail (Left-center) -->
+  <path fill="#084148" d="M138 264V130q62 34 78 134z"/>
+  <path fill="#ffffff" stroke="#084148" stroke-width="2.5" d="M144 260V140q54 34 64 120z"/>
+  <path d="M144 176q28 10 42 36M144 210q24 8 38 30" stroke="#0c5861" stroke-width="2" fill="none" opacity="0.7"/>
+  <rect x="134" y="106" width="5" height="24" fill="#efa430"/>
+  <!-- Museum of the Future torus landmark -->
+  <path d="M236 264c4-8 16-12 46-12s42 4 46 12z" fill="#084148"/>
+  <ellipse cx="282" cy="228" rx="33" ry="26" fill="none" stroke="#084148" stroke-width="16"/>
+  <ellipse cx="282" cy="228" rx="33" ry="26" fill="none" stroke="#f8f4ec" stroke-width="10"/>
+  <ellipse cx="282" cy="228" rx="22" ry="15" fill="none" stroke="#0c5861" stroke-width="1.6" opacity="0.5"/>
+  <!-- Burj Khalifa soaring stepped spire (Right-center hero) -->
+  <path fill="#0c5861" d="M366 264v-68h10v-32h8v-36h7v-38h6v-36h5V14h3v40h5v36h6v38h7v36h8v32h10v68z"/>
+  <path d="M386 128v136M403.5 54v210M421 128v136" stroke="#f7dfc0" stroke-width="1.3" opacity="0.5"/>
+  <!-- Flanking Marina skyline -->
+  <path fill="#8c6d4d" d="M472 264v-88h24v88zm30 0v-62h28v62zm32 0v-104h22v104z" opacity="0.75"/>
+  <!-- Persian Gulf water strip -->
+  <rect y="264" width="600" height="70" fill="#1e6b74"/>
+  <path d="M0 264h600" stroke="#062e34" stroke-width="2" opacity="0.4"/>
+  <path d="M64 286h88M244 298h68M414 284h94M150 314h58" stroke="#f7dfc0" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+</svg>
