@@ -132,7 +132,7 @@ var text = "Hi " + brand + ", I would like a free profile check.\n" +
 (v.message ? "\nMessage: " + v.message : "");
 var ep = f.getAttribute("data-endpoint"), wa = f.getAttribute("data-wa"), ig = f.getAttribute("data-ig");
 if (ep) {
-/* Leads go to the shared Abbacy lead sheet (same Apps Script). Every row is marked as The Abroad Mentor. */
+/* Leads go to the shared lead sheet; every row is marked as The Abroad Mentor. */
 var btn = f.querySelector("button[type=submit]");
 btn.disabled = true; say("Sending...", "ok");
 var lead = {

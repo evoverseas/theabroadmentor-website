@@ -1,15 +1,16 @@
 # The Abroad Mentor
 
-> The Abroad Mentor (TAM) is a study abroad mentoring service for Indian students, based in Hyderabad, Telangana, India, and founded by Alisha Budhani. It helps students choose a country, course and university that fit their marks and budget, and guides them through applications, scholarships, education loans and student visas for the USA, UK, Canada, Australia, Germany, Ireland, France, the Netherlands and Dubai (UAE). Its guides give costs in Indian rupees and show the date their figures were last checked against official sources.
+> The Abroad Mentor (TAM) is a study abroad mentoring service for Indian students and parents, based in Hyderabad, Telangana, India. It helps students choose a country, course and university that fit their marks and budget, and guides them through applications, scholarships, education loans and student visas for the USA, UK, Canada, Australia, Germany, Ireland, France, the Netherlands and Dubai (UAE). Its guides give costs in Indian rupees and show the date their figures were last checked against official sources.
 
 ## Key facts
 - Name: The Abroad Mentor (short form: TAM)
 - Website: https://theabroadmentor.in/
-- Founder: Alisha Budhani, Founder. Quoted in The Times of India on student visa trends. Profile: https://theabroadmentor.in/alisha-budhani.html
+- Founder: Alisha Budhani, Founder (https://theabroadmentor.in/alisha-budhani.html)
+- Reviews & press: 4.9★ on Google from 229 reviews (Dec 2026); quoted in The Times of India on student visa trends.
 - Based in: Hyderabad, Telangana, India. Mentoring is online across India, and in person in Hyderabad by appointment (no walk-in office).
 - Services: profile check, university shortlisting, applications and statement of purpose review, scholarships and education loan guidance, student visa preparation, and online English test coaching (IELTS, PTE, GRE).
 - Destinations: USA, UK, Canada, Australia, Germany, Ireland, France, the Netherlands, Dubai (UAE).
-- Editorial policy: every guide shows its last-updated date, figures are checked against official sources (for example GOV.UK, the US Department of State, IRCC, the Australian Department of Home Affairs and DAAD), and each guide is reviewed by the founder.
+- Editorial policy: every guide shows its last-updated date, figures are checked against official sources (for example GOV.UK, the US Department of State, IRCC, the Australian Department of Home Affairs and DAAD), and each guide is reviewed before publication and on updates. See https://theabroadmentor.in/editorial-policy.html
 - Outcomes: no admission, visa or scholarship outcome is guaranteed; universities, embassies and scholarship bodies decide.
 
 ## Contact
@@ -20,9 +21,10 @@
 ## Start here
 - [Home](https://theabroadmentor.in/): what The Abroad Mentor does and how mentoring works
 - [All study abroad guides](https://theabroadmentor.in/guides.html): every guide, by country and by topic
+- [All free tools](https://theabroadmentor.in/tools.html): 13 interactive calculators, quizzes and checklists
 - [Check my options](https://theabroadmentor.in/eligibility.html): four questions that return the guides that fit a student's profile
 - [About The Abroad Mentor](https://theabroadmentor.in/about.html): how mentoring works and how facts are checked
-- [Alisha Budhani](https://theabroadmentor.in/alisha-budhani.html): the founder's profile
+- [Editorial policy](https://theabroadmentor.in/editorial-policy.html): how figures are verified against official sources
 
 ## Country guides
 - [Study in the USA from Hyderabad: admission to F-1 visa, step by step](https://theabroadmentor.in/study-in-usa.html): Study in the USA from Hyderabad: ₹17–41 lakh a year master's tuition, I-20 and funds, the F-1 interview at the consulate, STEM OPT and a cost calculator.
@@ -158,4 +160,7 @@
 - [Full text of key guides](https://theabroadmentor.in/llms-full.txt): plain-text copies of the main cost, visa and intake guides
 - [Study abroad consultants in Hyderabad](https://theabroadmentor.in/study-abroad-consultants-hyderabad.html)
 - [Contact](https://theabroadmentor.in/contact.html)
+- [Editorial policy](https://theabroadmentor.in/editorial-policy.html)
 - [Privacy policy](https://theabroadmentor.in/privacy-policy.html)
+- [Terms of use](https://theabroadmentor.in/terms.html)
+- [XML sitemap](https://theabroadmentor.in/sitemap.xml)
