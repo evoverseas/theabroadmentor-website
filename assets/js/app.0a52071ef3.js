@@ -116,8 +116,54 @@ target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" })
 var nm = d.getElementById("f-name");
 if (nm) setTimeout(function () { nm.focus({ preventScroll: true }); }, reduce ? 0 : 350);
 });
+var tyRoot = d.getElementById("ty-root");
+if (tyRoot) {
+  try {
+    var rawTy = sessionStorage.getItem("tam_thanks");
+    var data = rawTy ? JSON.parse(rawTy) : null;
+    if (data && (!data.ts || (Date.now() - data.ts) < 7200000)) {
+      var tyTitle = d.getElementById("ty-title");
+      if (tyTitle && data.firstName) tyTitle.textContent = "Thank you, " + String(data.firstName).slice(0, 40) + ".";
+      var tySub = d.getElementById("ty-sub");
+      if (tySub) {
+        tySub.textContent = data.via === "wa"
+          ? "We prepared your WhatsApp message. Tap below if WhatsApp did not open automatically."
+          : "We have received your details and will reply on WhatsApp soon. Want a faster reply right now?";
+      }
+      var sum = d.getElementById("ty-summary");
+      if (sum) {
+        var rows = [];
+        if (data.request) rows.push(["Request", data.request]);
+        if (data.country) rows.push(["Country", data.country]);
+        if (data.intake && data.intake !== "Not sure yet") rows.push(["Intake", data.intake]);
+        if (rows.length) {
+          sum.textContent = "";
+          rows.forEach(function (pair) {
+            var item = d.createElement("div");
+            var dt = d.createElement("dt"); dt.textContent = pair[0];
+            var dd = d.createElement("dd"); dd.textContent = String(pair[1]).slice(0, 100);
+            item.appendChild(dt); item.appendChild(dd); sum.appendChild(item);
+          });
+          sum.hidden = false;
+        }
+      }
+      var tyWa = d.getElementById("ty-wa");
+      if (tyWa && data.waUrl && /^https:\/\/wa\.me\//.test(data.waUrl)) tyWa.href = data.waUrl;
+      var tyBack = d.getElementById("ty-back");
+      if (tyBack && data.backUrl && /^\/(?!\/)/.test(data.backUrl) && data.backUrl.indexOf("thank-you") === -1) {
+        tyBack.href = data.backUrl;
+        tyBack.textContent = "Back to previous page";
+      }
+    }
+  } catch (eTy) {}
+}
 var f = d.getElementById("enquiry");
 if (!f) return;
+w.addEventListener("pageshow", function (ev) {
+  if (!ev.persisted) return;
+  var b2 = f.querySelector("button[type=submit]");
+  if (b2) b2.disabled = false;
+});
 var msg = f.querySelector(".fmsg");
 function say(t, cls, link) {
 msg.textContent = t;
@@ -140,6 +186,30 @@ d.body.appendChild(ta); ta.select(); ok = d.execCommand("copy"); d.body.removeCh
 if (navigator.clipboard && w.isSecureContext) { navigator.clipboard.writeText(t).catch(function () {}); ok = true; }
 return ok;
 }
+function thanksPath() {
+  var attr = f.getAttribute("data-thanks");
+  if (attr) return attr;
+  return location.pathname.indexOf("/theabroadmentor-website/") === 0
+    ? "/theabroadmentor-website/thank-you.html"
+    : "/thank-you.html";
+}
+function saveThanks(v, waUrl, via, formType) {
+  var h = d.getElementById("enq-h");
+  var reqLabel = h ? h.textContent.replace(/\s+/g, " ").trim().slice(0, 90) : "Free profile check";
+  var payload = {
+    firstName: v.name.split(/\s+/)[0].slice(0, 40),
+    country: v.country || "Not sure yet",
+    intake: v.intake || "Not sure yet",
+    request: reqLabel,
+    pageTitle: (d.title || "").split("|")[0].trim().slice(0, 90),
+    backUrl: location.pathname + location.search,
+    formType: formType || "",
+    waUrl: waUrl || "",
+    via: via || "sheet",
+    ts: Date.now()
+  };
+  try { sessionStorage.setItem("tam_thanks", JSON.stringify(payload)); } catch (eS) {}
+}
 f.addEventListener("submit", function (e) {
 e.preventDefault();
 if (f.querySelector("[name=website]").value) return; // honeypot
@@ -154,10 +224,12 @@ var text = "Hi " + brand + ", I would like a free profile check.\n" +
 "\nCountry of interest: " + (v.country || "Not sure yet") + "\nIntake: " + (v.intake || "Not sure yet") +
 (v.message ? "\nMessage: " + v.message : "");
 var ep = f.getAttribute("data-endpoint"), wa = f.getAttribute("data-wa"), ig = f.getAttribute("data-ig");
+var waUrl = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(text) : "";
+var dest = thanksPath();
 if (ep) {
 /* Leads go to the shared lead sheet; every row is marked as The Abroad Mentor. */
 var btn = f.querySelector("button[type=submit]");
-btn.disabled = true; say("Sending...", "ok");
+if (btn) btn.disabled = true;
 var lead = {
   name: v.name, phone: v.phone, email: v.email || "",
   destination: v.country || "Not sure yet", intake: v.intake || "Not sure yet",
@@ -168,26 +240,41 @@ var lead = {
 try { ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"].forEach(function (k) {
   var q = new URLSearchParams(location.search).get(k); if (q) sessionStorage.setItem("tam_" + k, q);
   var s2 = sessionStorage.getItem("tam_" + k); if (s2) lead[k] = s2; }); } catch (e2) {}
-var body = JSON.stringify(lead), sent = false;
-var done = function () {
-  say("Thank you, " + v.name.split(" ")[0] + ". We have your details and will reply on WhatsApp soon. Want a faster reply?", "ok",
-    wa ? { href: "https://wa.me/" + wa + "?text=" + encodeURIComponent(text), text: "Message us on WhatsApp now" } : null);
-  f.reset(); btn.disabled = false;
-  try { if (w.gtag) w.gtag("event", "generate_lead", { form_type: lead.form_type }); } catch (e3) {}
-};
-try { fetch(ep, { method: "POST", headers: { "Content-Type": "text/plain;charset=UTF-8" }, body: body, keepalive: true })
-  .then(done).catch(function () {
-    if (navigator.sendBeacon && navigator.sendBeacon(ep, new Blob([body], { type: "text/plain;charset=UTF-8" }))) { done(); return; }
-    say("Could not send. Please try again, or message us on WhatsApp.", "err", wa ? { href: "https://wa.me/" + wa + "?text=" + encodeURIComponent(text), text: "Message on WhatsApp" } : null);
-    btn.disabled = false; });
-  sent = true; } catch (e4) {}
-if (!sent && navigator.sendBeacon) { navigator.sendBeacon(ep, new Blob([body], { type: "text/plain;charset=UTF-8" })); done(); }
+var body = JSON.stringify(lead), navigated = false;
+saveThanks(v, waUrl, "sheet", lead.form_type);
+try { if (w.gtag) w.gtag("event", "generate_lead", { form_type: lead.form_type, transport_type: "beacon" }); } catch (e3) {}
+function go() {
+  if (navigated) return;
+  navigated = true;
+  w.location.href = dest;
+}
+/* Queue immediately with sendBeacon so confirmation is instant and survives page unload. */
+var queued = false;
+try {
+  if (navigator.sendBeacon) {
+    queued = navigator.sendBeacon(ep, new Blob([body], { type: "text/plain;charset=UTF-8" }));
+  }
+} catch (eB) { queued = false; }
+if (queued) { go(); return; }
+if (navigator.onLine === false) {
+  say("You appear to be offline. Please try again, or message us on WhatsApp.", "err", waUrl ? { href: waUrl, text: "Message on WhatsApp" } : null);
+  if (btn) btn.disabled = false;
+  return;
+}
+try {
+  fetch(ep, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=UTF-8" }, body: body, keepalive: true })
+    .then(go, go);
+  setTimeout(go, 120);
+} catch (e4) {
+  say("Could not send. Please try again, or message us on WhatsApp.", "err", waUrl ? { href: waUrl, text: "Message on WhatsApp" } : null);
+  if (btn) btn.disabled = false;
+}
 return;
 }
 if (wa) {
-var wu = "https://wa.me/" + wa + "?text=" + encodeURIComponent(text);
-say("WhatsApp is opening with your details filled in. Press send and we reply there.", "ok", { href: wu, text: "WhatsApp did not open? Tap here" });
-w.open(wu, "_blank", "noopener");
+saveThanks(v, waUrl, "wa", "tam_" + (f.getAttribute("data-form") || "enquiry"));
+w.open(waUrl, "_blank", "noopener");
+w.location.href = dest;
 return;
 }
 var copied = copy(text);
